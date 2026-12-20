@@ -6,4 +6,8 @@ For a local preview run `python3 -m http.server 8000 --directory consciousness` 
 
 ## Hosting
 
-Use a separate Cloudflare Pages project connected to this repository. Select main, leave the root at the repository root, choose no framework, use `exit 0` for the build command and `consciousness` for the output directory. Register consciousness.santimj.com under Custom domains in that project. Leave the Hugo site and its CNAME unchanged.
+Use Cloudflare Workers Static Assets. Connect the Worker named `consciousness` to the `main` branch of this repository, with the repository root as the working directory. Leave the build command empty and keep the deploy command `npx wrangler deploy`. The root [wrangler.jsonc](wrangler.jsonc) publishes only the four files under `consciousness/`. The Hugo site has a separate GitHub Actions workflow and keeps its existing CNAME.
+
+After the first deployment, add `consciousness.santimj.com` as a custom domain in the Worker's settings. The domain is managed in Cloudflare.
+
+Run `npx wrangler deploy --dry-run` from the repository root to validate the configuration without publishing.
