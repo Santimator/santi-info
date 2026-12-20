@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Consciousness · Research Library</title>
+<meta name="description" content="A searchable index of consciousness research. Browse experiments, clinical studies, field reports, replications and public datasets.">
+<meta name="theme-color" content="#102a36">
+<link rel="stylesheet" href="style.css">
+<script defer src="library.js"></script>
+</head>
+<body>
+<header>
+ <div class="wrap">
+  <svg id="art" viewBox="0 0 540 310" aria-hidden="true"></svg>
+  <div class="brand"><a href="https://santimj.com/">SANTI MJ</a> <span>/</span> Research library</div>
+  <h1>Consciousness</h1>
+  <p>Experiments, observations and open data</p>
+ </div>
+</header>
+<main class="wrap">
+ <form role="search" id="tools">
+  <label class="search"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="M15 15L22 22"/></svg><input id="query" type="search" aria-label="Search sources" placeholder="Search by topic, author, title or year" autocomplete="off"></label>
+  <select id="topic" aria-label="Topic"></select>
+  <select id="type" aria-label="Source type"><option value="">All source types</option></select>
+  <select id="sort" aria-label="Order"><option value="">By topic</option><option value="new">Newest first</option><option value="old">Oldest first</option></select>
+ <div class="dates"><label>From <select id="from" aria-label="From year"></select></label><label>To <select id="to" aria-label="To year"></select></label></div>
+ </form>
+ <div class="columns">
+  <aside><h2>Topics</h2><nav aria-label="Filter by topic"></nav></aside>
+  <div>
+   <div class="status"><span id="count" role="status">Loading sources…</span><button hidden id="clear">Clear filters</button><button id="toggle" hidden>Expand all</button></div>
+   <noscript>Enable JavaScript to filter the library or <a href="sources.json">open the source list</a>.</noscript>
+   <div id="results"></div>
+  </div>
+ </div>
+</main>
+<footer class="wrap"><a download href="sources.json">Download catalogue (JSON)</a><a href="#tools">Back to search</a></footer>
+</body></html>

@@ -1,0 +1,623 @@
+{
+  "Mediumship": [
+    {
+      "title": "Controlled tests of professional mediums",
+      "author": "O’Keeffe & Wiseman",
+      "year": 2005,
+      "type": "Experiment",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/15969829/"
+    },
+    {
+      "title": "Triple-blind readings with a proxy sitter",
+      "author": "Beischel & Schwartz",
+      "year": 2007,
+      "type": "Experiment",
+      "url": "https://www.windbridge.org/papers/BeischelEXPLORE2007vol3.pdf"
+    },
+    {
+      "title": "Matching readings to deceased individuals",
+      "author": "Kelly & Arcangel",
+      "year": 2011,
+      "type": "Experiment",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/21206241/"
+    },
+    {
+      "title": "EEG during reported communication with the deceased",
+      "author": "Delorme et al.",
+      "year": 2013,
+      "type": "Experiment",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/24312063/"
+    },
+    {
+      "title": "Blinded mediumship readings · replication and extension",
+      "author": "Beischel et al.",
+      "year": 2015,
+      "type": "Experiment",
+      "url": "https://www.windbridge.org/papers/BeischelEXPLORE2015vol11.pdf"
+    },
+    {
+      "title": "Photograph classification by mediums and controls",
+      "author": "Delorme et al.",
+      "year": 2020,
+      "type": "Experiment",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/33166828/"
+    },
+    {
+      "title": "Mediumship accuracy under a triple-blind protocol",
+      "author": "Tressoldi et al.",
+      "year": 2022,
+      "type": "Experiment",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/34147342/"
+    },
+    {
+      "title": "100 readings with three levels of blinding",
+      "author": "Tressoldi et al.",
+      "year": 2025,
+      "type": "Experiment",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/36507932/"
+    },
+    {
+      "title": "Information reported by mediums · meta-analysis of 18 experiments",
+      "author": "Sarraf et al.",
+      "year": 2021,
+      "type": "Review",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/32660815/"
+    }
+  ],
+  "Near-death experiences": [
+    {
+      "title": "Near-death experiences in 344 cardiac arrest survivors in the Netherlands",
+      "author": "van Lommel et al.",
+      "year": 2001,
+      "type": "Clinical study",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/11755611/"
+    },
+    {
+      "title": "Prospective study of cardiac arrest survivors in Southampton",
+      "author": "Parnia et al.",
+      "year": 2001,
+      "type": "Clinical study",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/11426476/"
+    },
+    {
+      "title": "Near-death experiences in a cardiac unit with 1,595 patients",
+      "author": "Greyson",
+      "year": 2003,
+      "type": "Clinical study",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/12850659/"
+    },
+    {
+      "title": "AWARE I · awareness during resuscitation",
+      "author": "Parnia et al.",
+      "year": 2014,
+      "type": "Clinical study",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/25301715/"
+    },
+    {
+      "title": "AWARE II · EEG and audiovisual testing during CPR",
+      "author": "Parnia et al.",
+      "year": 2023,
+      "type": "Clinical study",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37423492/"
+    },
+    {
+      "title": "Gamma oscillations and connectivity in the dying human brain",
+      "author": "Xu et al.",
+      "year": 2023,
+      "type": "Clinical study",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37126719/"
+    },
+    {
+      "title": "Distressing near-death experiences",
+      "author": "Greyson & Bush",
+      "year": 1992,
+      "type": "Field study",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/1557473/"
+    },
+    {
+      "title": "Comparing NDE memories with real and imagined events",
+      "author": "Thonnard et al.",
+      "year": 2013,
+      "type": "Field study",
+      "url": "https://doi.org/10.1371/journal.pone.0057620"
+    },
+    {
+      "title": "Life reviews · seven interviews and a questionnaire with 264 participants",
+      "author": "Katz et al.",
+      "year": 2017,
+      "type": "Field study",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/27840285/"
+    },
+    {
+      "title": "Thematic analysis of near-death accounts",
+      "author": "Cassol et al.",
+      "year": 2018,
+      "type": "Field study",
+      "url": "https://doi.org/10.1371/journal.pone.0193001"
+    },
+    {
+      "title": "DMT and near-death experience questionnaire scores",
+      "author": "Timmermann et al.",
+      "year": 2018,
+      "type": "Experiment",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/30174629/"
+    },
+    {
+      "title": "Systematic review of the aftereffects of NDEs",
+      "author": "Miquel-Sendra & García-Alandete",
+      "year": 2025,
+      "type": "Review",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40498885/"
+    }
+  ],
+  "Past-life memories": [
+    {
+      "title": "Three Sri Lankan cases with written records made before verification",
+      "author": "Stevenson & Samararatne",
+      "year": 1988,
+      "type": "Case report",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/3199111/"
+    },
+    {
+      "title": "Memory, verbal ability and suggestibility in children reporting previous lives",
+      "author": "Haraldsson",
+      "year": 1995,
+      "type": "Field study",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/7623016/"
+    },
+    {
+      "title": "Psychological assessment of children reporting past-life memories",
+      "author": "Haraldsson",
+      "year": 2003,
+      "type": "Field study",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/12689435/"
+    },
+    {
+      "title": "The James Leininger case · initial investigation",
+      "author": "Tucker",
+      "year": 2016,
+      "type": "Case report",
+      "url": "https://med.virginia.edu/perceptual-studies/wp-content/uploads/sites/360/2017/04/REI42-Tucker-James-LeiningerPIIS1550830716000331.pdf"
+    },
+    {
+      "title": "James Leininger · re-examination of the records",
+      "author": "Sudduth",
+      "year": 2022,
+      "type": "Reanalysis",
+      "url": "https://journalofscientificexploration.org/index.php/jse/article/download/2515/1561"
+    },
+    {
+      "title": "James Leininger · response to Sudduth",
+      "author": "Tucker",
+      "year": 2022,
+      "type": "Reanalysis",
+      "url": "https://journalofscientificexploration.org/index.php/jse/article/download/2613/1579"
+    },
+    {
+      "title": "Reported past-life memories · scoping review of 78 studies",
+      "author": "Moraes et al.",
+      "year": 2022,
+      "type": "Review",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/34147343/"
+    }
+  ],
+  "Telepathy": [
+    {
+      "title": "Ganzfeld replication studies · meta-analysis",
+      "author": "Milton & Wiseman",
+      "year": 1999,
+      "type": "Review",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/10414223/"
+    },
+    {
+      "title": "Videotaped telephone telepathy · 271 trials",
+      "author": "Sheldrake & Smart",
+      "year": 2003,
+      "type": "Experiment",
+      "url": "https://sheldrake.org/research/telepathy/videotaped-experiments-on-telephone-telepathy"
+    },
+    {
+      "title": "Telephone telepathy replication · 397 valid calls",
+      "author": "Schmidt et al.",
+      "year": 2004,
+      "type": "Experiment",
+      "url": "https://www.researchgate.net/publication/245967164_DO_YOU_KNOW_WHO_IS_ON_THE_PHONE_REPLICATION_OF_AN_EXPERIMENT_ON_TELEPHONE_TELEPATHY"
+    },
+    {
+      "title": "EEG correlations between isolated participants",
+      "author": "Radin et al.",
+      "year": 2017,
+      "type": "Reanalysis",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5490474/"
+    },
+    {
+      "title": "Ganzfeld experiments from 1974 to 2020 · registered meta-analysis",
+      "author": "Tressoldi & Storm",
+      "year": 2024,
+      "type": "Review",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38813059/"
+    },
+    {
+      "title": "Multisite Ganzfeld data · methods paper archive",
+      "author": "Marcusson-Clavertz et al.",
+      "year": 2026,
+      "type": "Dataset",
+      "url": "https://zenodo.org/records/18984453"
+    }
+  ],
+  "Precognition": [
+    {
+      "title": "Intuition through time · presentiment testing",
+      "author": "Radin et al.",
+      "year": 2009,
+      "type": "Experiment",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/19608110/"
+    },
+    {
+      "title": "EEG before unpredictable stimuli in meditators and non-meditators",
+      "author": "Radin et al.",
+      "year": 2011,
+      "type": "Experiment",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/21907152/"
+    },
+    {
+      "title": "Feeling the future · nine experiments",
+      "author": "Bem",
+      "year": 2011,
+      "type": "Experiment",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/21280961/"
+    },
+    {
+      "title": "Three unsuccessful replications of retroactive recall",
+      "author": "Ritchie et al.",
+      "year": 2012,
+      "type": "Experiment",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/22432019/"
+    },
+    {
+      "title": "Correcting the past · replication experiments",
+      "author": "Galak et al.",
+      "year": 2012,
+      "type": "Experiment",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/22924750/"
+    },
+    {
+      "title": "Physiological anticipation before unpredictable stimuli",
+      "author": "Mossbridge et al.",
+      "year": 2012,
+      "type": "Review",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/23109927/"
+    },
+    {
+      "title": "Anticipation of random events · meta-analysis of 90 experiments",
+      "author": "Bem et al.",
+      "year": 2015,
+      "type": "Review",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/26834996/"
+    },
+    {
+      "title": "Multilab replication of Bem’s precognition task",
+      "author": "Transparent Psi Project",
+      "year": 2023,
+      "type": "Experiment",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9890107/"
+    },
+    {
+      "title": "Raw trial results and logs",
+      "author": "Transparent Psi Project",
+      "year": 2023,
+      "type": "Dataset",
+      "url": "https://github.com/kekecsz/transparent-psi-results"
+    },
+    {
+      "title": "Precognition replication with experimental controls",
+      "author": "AMP–TPP",
+      "year": 2025,
+      "type": "Experiment",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12588471/"
+    },
+    {
+      "title": "Replication project · experimental data",
+      "author": "AMP–TPP",
+      "year": 2025,
+      "type": "Dataset",
+      "url": "https://osf.io/68wy2/files"
+    },
+    {
+      "title": "Replication project · statistical analysis scripts",
+      "author": "AMP–TPP",
+      "year": 2025,
+      "type": "Code",
+      "url": "https://osf.io/k5fnx/files"
+    },
+    {
+      "title": "Preregistration · study 1",
+      "author": "AMP–TPP",
+      "year": 2025,
+      "type": "Protocol",
+      "url": "https://osf.io/s9bqr"
+    },
+    {
+      "title": "Preregistration · study 2",
+      "author": "AMP–TPP",
+      "year": 2025,
+      "type": "Protocol",
+      "url": "https://osf.io/3wqk8"
+    },
+    {
+      "title": "Preregistration · studies 1 and 2 without participants",
+      "author": "AMP–TPP",
+      "year": 2025,
+      "type": "Protocol",
+      "url": "https://osf.io/3gtqk"
+    },
+    {
+      "title": "Preregistration · study 3",
+      "author": "AMP–TPP",
+      "year": 2025,
+      "type": "Protocol",
+      "url": "https://osf.io/qkv6p"
+    }
+  ],
+  "Remote viewing": [
+    {
+      "title": "Information transmission under sensory shielding",
+      "author": "Targ & Puthoff",
+      "year": 1974,
+      "type": "Experiment",
+      "url": "https://www.nature.com/articles/251602a0"
+    },
+    {
+      "title": "Contextual cues in remote viewing transcripts",
+      "author": "Marks & Kammann",
+      "year": 1978,
+      "type": "Reanalysis",
+      "url": "https://www.nature.com/articles/274680a0"
+    },
+    {
+      "title": "Evaluation of US government remote viewing research",
+      "author": "American Institutes for Research",
+      "year": 1995,
+      "type": "Review",
+      "url": "https://irp.fas.org/program/collect/air1995.pdf"
+    },
+    {
+      "title": "STAR GATE · declassified documents",
+      "author": "CIA",
+      "year": null,
+      "type": "Archive",
+      "url": "https://www.cia.gov/readingroom/collection/stargate"
+    }
+  ],
+  "Mind and matter": [
+    {
+      "title": "Psychokinesis · human intention and random number generators",
+      "author": "Bösch et al.",
+      "year": 2006,
+      "type": "Review",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/16822162/"
+    },
+    {
+      "title": "Quantum randomness and intention · 12,571 participants",
+      "author": "Maier et al.",
+      "year": 2018,
+      "type": "Experiment",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5872141/"
+    },
+    {
+      "title": "Conscious attention and double-slit interference · six experiments",
+      "author": "Radin et al.",
+      "year": 2012,
+      "type": "Experiment",
+      "url": "https://doi.org/10.4006/0836-1398-25.2.157"
+    },
+    {
+      "title": "Independent analysis of double-slit data",
+      "author": "Tremblay",
+      "year": 2019,
+      "type": "Reanalysis",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/30730911/"
+    },
+    {
+      "title": "Testing for false positives in the Radin double-slit experiment",
+      "author": "Walleczek & von Stillfried",
+      "year": 2019,
+      "type": "Experiment",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/31507481/"
+    }
+  ],
+  "Distant intention": [
+    {
+      "title": "Double-blind test of water crystal formation",
+      "author": "Radin et al.",
+      "year": 2006,
+      "type": "Experiment",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/16979104/"
+    },
+    {
+      "title": "Intention, chocolate and self-reported mood",
+      "author": "Radin et al.",
+      "year": 2007,
+      "type": "Experiment",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17905358/"
+    },
+    {
+      "title": "Distant intention and autonomic activity in cancer patients",
+      "author": "Radin et al.",
+      "year": 2008,
+      "type": "Experiment",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/18602616/"
+    }
+  ],
+  "Lucidity and end of life": [
+    {
+      "title": "Hospice dreams and visions · longitudinal study",
+      "author": "Kerr et al.",
+      "year": 2014,
+      "type": "Clinical study",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/24410369/"
+    },
+    {
+      "title": "Hospice dreams and visions · qualitative interviews",
+      "author": "Nosek et al.",
+      "year": 2015,
+      "type": "Clinical study",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/24443170/"
+    },
+    {
+      "title": "Caregiver accounts of lucid episodes in advanced dementia",
+      "author": "Karlawish et al.",
+      "year": 2024,
+      "type": "Field study",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38134428/"
+    }
+  ],
+  "Brain and cognition": [
+    {
+      "title": "Hydrocephalus in an independently functioning adult",
+      "author": "Feuillet et al.",
+      "year": 2007,
+      "type": "Case report",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17658396/"
+    }
+  ],
+  "Altered states": [
+    {
+      "title": "Psilocybin and mystical experiences under controlled conditions",
+      "author": "Griffiths et al.",
+      "year": 2006,
+      "type": "Experiment",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/16826400/"
+    },
+    {
+      "title": "Meaning attributed to mystical experiences after 14 months",
+      "author": "Griffiths et al.",
+      "year": 2008,
+      "type": "Clinical study",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/18593735/"
+    },
+    {
+      "title": "EEG during nondual experiences in meditators",
+      "author": "Berman & Stevens",
+      "year": 2015,
+      "type": "Experiment",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/25460236/"
+    },
+    {
+      "title": "EEG during meditation on unified compassionate awareness",
+      "author": "Schoenberg et al.",
+      "year": 2018,
+      "type": "Experiment",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/29169033/"
+    }
+  ],
+  "Plant knowledge": [
+    {
+      "title": "Healing practices of a Peruvian shaman",
+      "author": "Luna",
+      "year": 1984,
+      "type": "Field study",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/6387284/"
+    },
+    {
+      "title": "Plants as teachers · interviews with four shamans in Iquitos",
+      "author": "Luna",
+      "year": 1984,
+      "type": "Field study",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/6492831/"
+    },
+    {
+      "title": "Shamans and scientists · three biologists’ accounts of ayahuasca sessions in Peru",
+      "author": "Narby",
+      "year": 1999,
+      "type": "Field report",
+      "url": "https://deoxyarchive.org/t/shamansci.html"
+    },
+    {
+      "title": "Teacher plants · interviews with 16 Peruvian Amazonian healers",
+      "author": "Berlowitz et al.",
+      "year": 2022,
+      "type": "Field study",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/34933085/"
+    },
+    {
+      "title": "Indigenous Amazonian medicine · perspectives of 13 healers in Peru",
+      "author": "Berlowitz et al.",
+      "year": 2025,
+      "type": "Field study",
+      "url": "https://doi.org/10.1371/journal.pgph.0003912"
+    },
+    {
+      "title": "Laboratory screening of 27 plants used by the Chayahuita against leishmaniasis",
+      "author": "Estevez et al.",
+      "year": 2007,
+      "type": "Experiment",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17889471/"
+    },
+    {
+      "title": "Medical ethnobotany of the Chayahuita in the Paranapura basin",
+      "author": "Odonne et al.",
+      "year": 2013,
+      "type": "Field study",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/23266276/"
+    }
+  ],
+  "Research archives": [
+    {
+      "title": "Near-death experience research and publications",
+      "author": "University of Virginia",
+      "year": null,
+      "type": "Archive",
+      "url": "https://med.virginia.edu/clinical/psychiatry-neurobehavioral-sciences/perceptual-studies/our-research/near-death-experiences-ndes"
+    },
+    {
+      "title": "Children reporting previous lives · case research programme",
+      "author": "University of Virginia",
+      "year": null,
+      "type": "Archive",
+      "url": "https://med.virginia.edu/clinical/psychiatry-neurobehavioral-sciences/perceptual-studies/our-research/children-who-report-memories-of-previous-lives"
+    },
+    {
+      "title": "Near-death experience testimony collection",
+      "author": "NDERF",
+      "year": null,
+      "type": "Archive",
+      "url": "https://www.nderf.org/"
+    },
+    {
+      "title": "Near-death experience accounts",
+      "author": "IANDS",
+      "year": null,
+      "type": "Archive",
+      "url": "https://iands.org/"
+    },
+    {
+      "title": "Mediumship publications",
+      "author": "Windbridge Research Center",
+      "year": null,
+      "type": "Archive",
+      "url": "https://www.windbridge.org/"
+    },
+    {
+      "title": "Experimental research bibliography",
+      "author": "Dean Radin",
+      "year": null,
+      "type": "Archive",
+      "url": "https://www.deanradin.com/recommended-references"
+    },
+    {
+      "title": "Research papers and experiments",
+      "author": "Rupert Sheldrake",
+      "year": null,
+      "type": "Archive",
+      "url": "https://www.sheldrake.org/research"
+    },
+    {
+      "title": "Journal issues and papers",
+      "author": "Journal of Scientific Exploration",
+      "year": null,
+      "type": "Archive",
+      "url": "https://journalofscientificexploration.org/index.php/jse/issue/archive"
+    }
+  ]
+}
