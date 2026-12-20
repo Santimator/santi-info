@@ -39,6 +39,7 @@ function row(item) {
 }
 function start(data) {
   const aliases = {
+    'Morphic resonance':'morphic fields campos mórficos resonancia mórfica formative causation',
     'Near-death experiences':'NDE NDEs CPR cardiac arrest',
     'Past-life memories':'past life reincarnation previous lives',
     'Mind and matter':'psychokinesis micro PK',

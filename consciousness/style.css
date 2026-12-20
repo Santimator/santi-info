@@ -4,12 +4,16 @@ body,h1,h2,p,ol{margin:0}
 .wrap{width:min(1120px,92%);margin:auto}
 header{background:#102a36;color:#fff;overflow:hidden}
 header .wrap{position:relative;padding:34px 0 76px;isolation:isolate}
-#art{position:absolute;height:122%;top:-11%;right:-5%;z-index:-1}
+#art{overflow:visible;position:absolute;width:48%;top:50%;transform:translateY(-50%);right:-5%;z-index:-1}
 .brand,aside h2,.status,small{font:600 12px/1.5 ui-monospace,monospace;letter-spacing:.09em;text-transform:uppercase}
 .brand,.brand a{color:#9fe2cf;text-decoration:none}
 .brand span{padding:0 10px;color:#72909a}
 h1{font:normal clamp(38px,7vw,86px)/1.13 Georgia,serif;letter-spacing:-.05em;margin:28px 0 10px}
-header p{color:#cee1e4;font-size:clamp(15px,2vw,19px)}
+figure{margin:20px 0 0;width:58%;max-width:640px}
+blockquote{margin:0;color:#edf6f7;font:clamp(17px,1.7vw,21px)/1.36 Georgia,serif;text-wrap:pretty}
+figcaption{color:#a7e3d5;margin-top:6px;font-size:13px;font-weight:600}
+figcaption a{color:#c6dbdf;font-weight:400;text-decoration-color:#73949b;text-underline-offset:3px}
+figcaption a:hover{color:white}
 form,.search,.columns,.status,nav button,footer,.entry{display:flex;align-items:center}
 form{position:relative;margin:-32px 0 38px;padding:10px;background:white;border-radius:12px;box-shadow:0 4px 22px #12283612;border:1px solid var(--line);gap:8px}
 .search{flex:1;padding-left:9px;color:var(--ink);gap:10px;min-width:0}
@@ -46,13 +50,13 @@ footer.wrap{margin-top:60px;padding:25px 0;border-top:1px solid var(--line)}
  form{flex-wrap:wrap}
  .search{flex-basis:100%}
  select{flex:1}
- #art{right:-22%;opacity:.65}
+ #art{right:-12%;width:52%;opacity:.65}
 }
 @media(max-width:620px){
  .wrap{width:91%}
  header .wrap{padding:25px 0 68px}
- #art{right:-170px;opacity:.38;top:-25%}
- header p{max-width:250px}
+ #art{right:-20%;top:58px;width:76%;opacity:.35}
+ header figure{width:100%}
  h1{font-size:11.5vw}
  form{margin-bottom:20px;gap:6px;padding:8px}
  #topic{flex-basis:100%}
