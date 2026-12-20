@@ -6,8 +6,16 @@ For a local preview run `python3 -m http.server 8000 --directory consciousness` 
 
 ## Hosting
 
-Use Cloudflare Workers Static Assets. Connect the Worker named `consciousness` to the `main` branch of this repository, with the repository root as the working directory. Leave the build command empty and keep the deploy command `npx wrangler deploy`. The root [wrangler.jsonc](wrangler.jsonc) publishes only the four files under `consciousness/`. The Hugo site has a separate GitHub Actions workflow and keeps its existing CNAME.
+Use Cloudflare Workers Static Assets. Connect the Worker named `consciousness` to the `main` branch of this repository, with the repository root as the working directory. Leave the build command empty and keep the deploy command `npx wrangler deploy`. The root [wrangler.jsonc](wrangler.jsonc) publishes only the static files under `consciousness/`. The Hugo site has a separate GitHub Actions workflow and keeps its existing CNAME.
 
 After the first deployment, add `consciousness.santimj.com` as a custom domain in the Worker's settings. The domain is managed in Cloudflare.
 
 Run `npx wrangler deploy --dry-run` from the repository root to validate the configuration without publishing.
+
+## Private feedback
+
+Enable Cloudflare Email Sending for santimj.com. The sender is library@santimj.com. Verify the receiving address under Email Service destination addresses (required on Workers Free). In the consciousness Worker's runtime settings add a **secret** named CONTACT_TO containing just the receiving address. Keep the address out of this repository, the static directory and build variables.
+
+The Worker handles /api/contact. GET checks configuration presence only. POST uses a fixed sender and recipient, two preset subjects and a plain-text body. Visitor email is optional and unverified. The rate limit is three requests per minute per IP per Cloudflare location. No message is sent when the secret is missing. Confirm delivery with a test after activation.
+
+Run `node --test tests/contact.test.mjs` for the handler tests. Preview with `npx wrangler dev --local --var CONTACT_TO:editor@example.org` to capture mail locally. A static HTTP preview alone cannot deliver mail.

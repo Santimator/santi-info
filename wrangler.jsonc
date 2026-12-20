@@ -3,5 +3,21 @@
   "compatibility_date": "2026-12-01",
   "assets": {
     "directory": "./consciousness"
-  }
+  },
+  "main": "contact-worker.mjs",
+  "send_email": [
+    {
+      "name": "CONTACT_MAIL"
+    }
+  ],
+  "ratelimits": [
+    {
+      "name": "CONTACT_LIMIT",
+      "namespace_id": "413790",
+      "simple": {
+        "limit": 3,
+        "period": 60
+      }
+    }
+  ]
 }
