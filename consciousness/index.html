@@ -6,9 +6,9 @@
 <title>Consciousness · Research Library</title>
 <meta name="description" content="A searchable index of consciousness research. Browse experiments, clinical studies, field reports, replications and public datasets.">
 <meta name="theme-color" content="#102a36">
-<link rel="stylesheet" href="style.css?v=2">
+<link rel="stylesheet" href="style.css?v=4">
 <script defer src="contact.js"></script>
-<script defer src="library.js?v=2"></script>
+<script defer src="library.js?v=4"></script>
 </head>
 <body>
 <header>
@@ -32,8 +32,28 @@
   <select id="topic" aria-label="Topic"></select>
   <select id="type" aria-label="Source type"><option value="">All source types</option></select>
   <select id="sort" aria-label="Order"><option value="">By topic</option><option value="new">Newest first</option><option value="old">Oldest first</option></select>
+  <select id="review" aria-label="Review status"><option value="">Any review status</option></select>
  <div class="dates"><label>From <select id="from" aria-label="From year"></select></label><label>To <select id="to" aria-label="To year"></select></label></div>
  </form>
+ <section class="strength" aria-label="Strength of evidence">
+  <div id="level" role="group" aria-label="Show sources by strength"></div>
+  <p id="levelnote"></p>
+  <details id="method"><summary>How sources are ranked</summary>
+   <dl>
+    <dt>Essential</dt><dd>Peer reviewed, with a large sample, randomization, preregistration or several independent centres. Start here.</dd>
+    <dt>Solid</dt><dd>Peer reviewed or officially commissioned, with a sound method. Smaller, disputed or not yet independently confirmed.</dd>
+    <dt>Exploratory</dt><dd>Pilots, interviews, surveys and experiments with weak controls.</dd>
+    <dt>Cases and archives</dt><dd>Individual cases, testimonies, raw data and collections.</dd>
+   </dl>
+   <p>Each source also shows how far we have reviewed it.</p>
+   <dl>
+    <dt>Full text reviewed</dt><dd>Methods and main results checked in the paper itself.</dd>
+    <dt>Abstract reviewed</dt><dd>Checked against the published abstract. The level may change once the full text is read.</dd>
+    <dt>In-depth review pending</dt><dd>We know what it is and have placed it by its type. Its content has not been assessed yet.</dd>
+   </dl>
+   <p>Levels rate the method, not whether a claim is true. Several essential studies found no effect, and they are here for that reason.</p>
+  </details>
+ </section>
  <div class="columns">
   <aside><h2>Topics</h2><nav aria-label="Filter by topic"></nav></aside>
   <div>

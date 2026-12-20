@@ -1,124 +1,183 @@
 {
-  "Mediumship": [
-    {
-      "title": "Controlled tests of professional mediums",
-      "author": "O’Keeffe & Wiseman",
-      "year": 2005,
-      "type": "Experiment",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/15969829/"
-    },
-    {
-      "title": "Triple-blind readings with a proxy sitter",
-      "author": "Beischel & Schwartz",
-      "year": 2007,
-      "type": "Experiment",
-      "url": "https://www.windbridge.org/papers/BeischelEXPLORE2007vol3.pdf"
-    },
-    {
-      "title": "Matching readings to deceased individuals",
-      "author": "Kelly & Arcangel",
-      "year": 2011,
-      "type": "Experiment",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/21206241/"
-    },
-    {
-      "title": "EEG during reported communication with the deceased",
-      "author": "Delorme et al.",
-      "year": 2013,
-      "type": "Experiment",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/24312063/"
-    },
-    {
-      "title": "Blinded mediumship readings · replication and extension",
-      "author": "Beischel et al.",
-      "year": 2015,
-      "type": "Experiment",
-      "url": "https://www.windbridge.org/papers/BeischelEXPLORE2015vol11.pdf"
-    },
-    {
-      "title": "Photograph classification by mediums and controls",
-      "author": "Delorme et al.",
-      "year": 2020,
-      "type": "Experiment",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/33166828/"
-    },
-    {
-      "title": "Mediumship accuracy under a triple-blind protocol",
-      "author": "Tressoldi et al.",
-      "year": 2022,
-      "type": "Experiment",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/34147342/"
-    },
-    {
-      "title": "100 readings with three levels of blinding",
-      "author": "Tressoldi et al.",
-      "year": 2025,
-      "type": "Experiment",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/36507932/"
-    },
-    {
-      "title": "Information reported by mediums · meta-analysis of 18 experiments",
-      "author": "Sarraf et al.",
-      "year": 2021,
-      "type": "Review",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/32660815/"
-    }
-  ],
   "Near-death experiences": [
     {
       "title": "Near-death experiences in 344 cardiac arrest survivors in the Netherlands",
       "author": "van Lommel et al.",
       "year": 2001,
       "type": "Clinical study",
+      "level": "Essential",
+      "finding": "18% of 344 resuscitated patients reported an NDE. Duration of the arrest and medication did not explain who had one.",
+      "review": "abstract",
       "url": "https://pubmed.ncbi.nlm.nih.gov/11755611/"
-    },
-    {
-      "title": "Prospective study of cardiac arrest survivors in Southampton",
-      "author": "Parnia et al.",
-      "year": 2001,
-      "type": "Clinical study",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/11426476/"
-    },
-    {
-      "title": "Near-death experiences in a cardiac unit with 1,595 patients",
-      "author": "Greyson",
-      "year": 2003,
-      "type": "Clinical study",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/12850659/"
-    },
-    {
-      "title": "AWARE I · awareness during resuscitation",
-      "author": "Parnia et al.",
-      "year": 2014,
-      "type": "Clinical study",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/25301715/"
     },
     {
       "title": "AWARE II · EEG and audiovisual testing during CPR",
       "author": "Parnia et al.",
       "year": 2023,
       "type": "Clinical study",
+      "level": "Essential",
+      "finding": "25 hospitals, 567 cardiac arrests. Near-normal EEG returned up to 60 minutes into CPR and 6 of 28 interviewed survivors recalled a transcendent experience. Nobody identified the hidden image.",
+      "review": "abstract",
       "url": "https://pubmed.ncbi.nlm.nih.gov/37423492/"
+    },
+    {
+      "title": "AWARE I · awareness during resuscitation",
+      "author": "Parnia et al.",
+      "year": 2014,
+      "type": "Clinical study",
+      "level": "Essential",
+      "finding": "2,060 cardiac arrests. 9% of interviewed survivors had an NDE and one had verifiable awareness when no brain function was expected.",
+      "review": "abstract",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/25301715/"
+    },
+    {
+      "title": "Near-death experiences in a cardiac unit with 1,595 patients",
+      "author": "Greyson",
+      "year": 2003,
+      "type": "Clinical study",
+      "level": "Essential",
+      "finding": "Consecutive admissions. NDEs were reported by 10% of cardiac arrest patients and 1% of other cardiac patients.",
+      "review": "abstract",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/12850659/"
+    },
+    {
+      "title": "A neuroscientific model of near-death experiences",
+      "author": "Martial et al.",
+      "year": 2025,
+      "type": "Review",
+      "level": "Solid",
+      "finding": "Argues that NDEs can be explained by what happens in the brain during a crisis.",
+      "review": "abstract",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40159547/"
+    },
+    {
+      "title": "Nationwide survey of Danish cardiac arrest survivors",
+      "author": "Stripp",
+      "year": 2026,
+      "type": "Clinical study",
+      "level": "Solid",
+      "finding": "Of 738 survivors, 32% had memories from the arrest and 6% met the criteria for an NDE.",
+      "review": "abstract",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43129965/"
+    },
+    {
+      "title": "Near-death experiences after cardiac arrest · scoping review",
+      "author": "Kovoor et al.",
+      "year": 2024,
+      "type": "Review",
+      "level": "Solid",
+      "finding": "11 prospective studies, with incidence between 6% and 39%.",
+      "review": "abstract",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38806961/"
+    },
+    {
+      "title": "EEG during fainting with near-death-like experiences",
+      "author": "Martial et al.",
+      "year": 2024,
+      "type": "Experiment",
+      "level": "Solid",
+      "finding": "8 of 22 volunteers had NDE-like features, linked to surges of brain activity.",
+      "review": "abstract",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/39067553/"
+    },
+    {
+      "title": "Standards for studying recalled experiences of death · consensus statement",
+      "author": "Parnia et al.",
+      "year": 2022,
+      "type": "Review",
+      "level": "Solid",
+      "finding": "Multidisciplinary guidelines on terms and methods.",
+      "review": "abstract",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/35181885/"
+    },
+    {
+      "title": "DMT and near-death experience questionnaire scores",
+      "author": "Timmermann et al.",
+      "year": 2018,
+      "type": "Experiment",
+      "level": "Solid",
+      "finding": "Placebo-controlled, 13 participants. DMT reproduced nearly all NDE features on the standard scale.",
+      "review": "abstract",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/30174629/"
+    },
+    {
+      "title": "NDE memories compared with real and imagined events · 122 survivors",
+      "author": "Moore & Greyson",
+      "year": 2017,
+      "type": "Field study",
+      "level": "Solid",
+      "finding": "NDE memories scored as more vivid than memories of real events.",
+      "review": "abstract",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/28329717/"
+    },
+    {
+      "title": "Surge of brain activity in rats after cardiac arrest",
+      "author": "Borjigin et al.",
+      "year": 2013,
+      "type": "Experiment",
+      "level": "Solid",
+      "finding": "Highly coherent gamma activity appeared within 30 seconds of the heart stopping.",
+      "review": "abstract",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/23940340/"
+    },
+    {
+      "title": "Prospective study of cardiac arrest survivors in Southampton",
+      "author": "Parnia et al.",
+      "year": 2001,
+      "type": "Clinical study",
+      "level": "Solid",
+      "finding": "11% of 63 survivors reported memories, most with NDE features.",
+      "review": "abstract",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/11426476/"
+    },
+    {
+      "title": "The near-death experience scale",
+      "author": "Greyson",
+      "year": 1983,
+      "type": "Field study",
+      "level": "Solid",
+      "finding": "The questionnaire used in most later NDE studies.",
+      "review": "abstract",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/6854303/"
+    },
+    {
+      "title": "Systematic review of the aftereffects of NDEs",
+      "author": "Miquel-Sendra & García-Alandete",
+      "year": 2025,
+      "type": "Review",
+      "level": "Solid",
+      "finding": "Aftereffects are mostly positive, with distress and trauma in a minority.",
+      "review": "abstract",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40498885/"
     },
     {
       "title": "Gamma oscillations and connectivity in the dying human brain",
       "author": "Xu et al.",
       "year": 2023,
       "type": "Clinical study",
+      "level": "Exploratory",
+      "finding": "Four dying patients. Two showed a surge of gamma activity and connectivity.",
+      "review": "abstract",
       "url": "https://pubmed.ncbi.nlm.nih.gov/37126719/"
     },
     {
-      "title": "Distressing near-death experiences",
-      "author": "Greyson & Bush",
-      "year": 1992,
+      "title": "A scale for rating evidence of verified perceptions in NDEs",
+      "author": "Greyson et al.",
+      "year": 2025,
       "type": "Field study",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/1557473/"
+      "level": "Exploratory",
+      "finding": "Tried on 17 cases. Human and AI raters broadly agreed on 14 of them.",
+      "review": "abstract",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41181682/"
     },
     {
       "title": "Comparing NDE memories with real and imagined events",
       "author": "Thonnard et al.",
       "year": 2013,
       "type": "Field study",
+      "level": "Exploratory",
+      "finding": "Only 8 patients with an NDE. Their NDE memories were richer than real or imagined ones.",
+      "review": "abstract",
       "url": "https://doi.org/10.1371/journal.pone.0057620"
     },
     {
@@ -126,6 +185,8 @@
       "author": "Katz et al.",
       "year": 2017,
       "type": "Field study",
+      "level": "Exploratory",
+      "review": "pending",
       "url": "https://pubmed.ncbi.nlm.nih.gov/27840285/"
     },
     {
@@ -133,555 +194,495 @@
       "author": "Cassol et al.",
       "year": 2018,
       "type": "Field study",
+      "level": "Exploratory",
+      "finding": "34 accounts sorted into recurring themes.",
+      "review": "abstract",
       "url": "https://doi.org/10.1371/journal.pone.0193001"
     },
     {
-      "title": "DMT and near-death experience questionnaire scores",
-      "author": "Timmermann et al.",
-      "year": 2018,
-      "type": "Experiment",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/30174629/"
-    },
-    {
-      "title": "Systematic review of the aftereffects of NDEs",
-      "author": "Miquel-Sendra & García-Alandete",
-      "year": 2025,
-      "type": "Review",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/40498885/"
-    }
-  ],
-  "Past-life memories": [
-    {
-      "title": "Three Sri Lankan cases with written records made before verification",
-      "author": "Stevenson & Samararatne",
-      "year": 1988,
-      "type": "Case report",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/3199111/"
-    },
-    {
-      "title": "Memory, verbal ability and suggestibility in children reporting previous lives",
-      "author": "Haraldsson",
-      "year": 1995,
-      "type": "Field study",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/7623016/"
-    },
-    {
-      "title": "Psychological assessment of children reporting past-life memories",
-      "author": "Haraldsson",
-      "year": 2003,
-      "type": "Field study",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/12689435/"
-    },
-    {
-      "title": "The James Leininger case · initial investigation",
-      "author": "Tucker",
-      "year": 2016,
-      "type": "Case report",
-      "url": "https://med.virginia.edu/perceptual-studies/wp-content/uploads/sites/360/2017/04/REI42-Tucker-James-LeiningerPIIS1550830716000331.pdf"
-    },
-    {
-      "title": "James Leininger · re-examination of the records",
-      "author": "Sudduth",
-      "year": 2022,
-      "type": "Reanalysis",
-      "url": "https://journalofscientificexploration.org/index.php/jse/article/download/2515/1561"
-    },
-    {
-      "title": "James Leininger · response to Sudduth",
-      "author": "Tucker",
-      "year": 2022,
-      "type": "Reanalysis",
-      "url": "https://journalofscientificexploration.org/index.php/jse/article/download/2613/1579"
-    },
-    {
-      "title": "Reported past-life memories · scoping review of 78 studies",
-      "author": "Moraes et al.",
-      "year": 2022,
-      "type": "Review",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/34147343/"
-    }
-  ],
-  "Telepathy": [
-    {
-      "title": "Ganzfeld replication studies · meta-analysis",
-      "author": "Milton & Wiseman",
-      "year": 1999,
-      "type": "Review",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/10414223/"
-    },
-    {
-      "title": "Videotaped telephone telepathy · 271 trials",
-      "author": "Sheldrake & Smart",
-      "year": 2003,
-      "type": "Experiment",
-      "url": "https://sheldrake.org/research/telepathy/videotaped-experiments-on-telephone-telepathy"
-    },
-    {
-      "title": "Telephone telepathy replication · 397 valid calls",
-      "author": "Schmidt et al.",
-      "year": 2004,
-      "type": "Experiment",
-      "url": "https://www.researchgate.net/publication/245967164_DO_YOU_KNOW_WHO_IS_ON_THE_PHONE_REPLICATION_OF_AN_EXPERIMENT_ON_TELEPHONE_TELEPATHY"
-    },
-    {
-      "title": "EEG correlations between isolated participants",
-      "author": "Radin et al.",
-      "year": 2017,
-      "type": "Reanalysis",
-      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5490474/"
-    },
-    {
-      "title": "Ganzfeld experiments from 1974 to 2020 · registered meta-analysis",
-      "author": "Tressoldi & Storm",
-      "year": 2024,
-      "type": "Review",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/38813059/"
-    },
-    {
-      "title": "Multisite Ganzfeld data · methods paper archive",
-      "author": "Marcusson-Clavertz et al.",
-      "year": 2026,
-      "type": "Dataset",
-      "url": "https://zenodo.org/records/18984453"
-    }
-  ],
-  "Precognition": [
-    {
-      "title": "Intuition through time · presentiment testing",
-      "author": "Radin et al.",
-      "year": 2009,
-      "type": "Experiment",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/19608110/"
-    },
-    {
-      "title": "EEG before unpredictable stimuli in meditators and non-meditators",
-      "author": "Radin et al.",
-      "year": 2011,
-      "type": "Experiment",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/21907152/"
-    },
-    {
-      "title": "Feeling the future · nine experiments",
-      "author": "Bem",
-      "year": 2011,
-      "type": "Experiment",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/21280961/"
-    },
-    {
-      "title": "Three unsuccessful replications of retroactive recall",
-      "author": "Ritchie et al.",
-      "year": 2012,
-      "type": "Experiment",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/22432019/"
-    },
-    {
-      "title": "Correcting the past · replication experiments",
-      "author": "Galak et al.",
-      "year": 2012,
-      "type": "Experiment",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/22924750/"
-    },
-    {
-      "title": "Physiological anticipation before unpredictable stimuli",
-      "author": "Mossbridge et al.",
-      "year": 2012,
-      "type": "Review",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/23109927/"
-    },
-    {
-      "title": "Anticipation of random events · meta-analysis of 90 experiments",
-      "author": "Bem et al.",
-      "year": 2015,
-      "type": "Review",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/26834996/"
-    },
-    {
-      "title": "Multilab replication of Bem’s precognition task",
-      "author": "Transparent Psi Project",
-      "year": 2023,
-      "type": "Experiment",
-      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9890107/"
-    },
-    {
-      "title": "Raw trial results and logs",
-      "author": "Transparent Psi Project",
-      "year": 2023,
-      "type": "Dataset",
-      "url": "https://github.com/kekecsz/transparent-psi-results"
-    },
-    {
-      "title": "Precognition replication with experimental controls",
-      "author": "AMP–TPP",
-      "year": 2025,
-      "type": "Experiment",
-      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12588471/"
-    },
-    {
-      "title": "Replication project · experimental data",
-      "author": "AMP–TPP",
-      "year": 2025,
-      "type": "Dataset",
-      "url": "https://osf.io/68wy2/files"
-    },
-    {
-      "title": "Replication project · statistical analysis scripts",
-      "author": "AMP–TPP",
-      "year": 2025,
-      "type": "Code",
-      "url": "https://osf.io/k5fnx/files"
-    },
-    {
-      "title": "Preregistration · study 1",
-      "author": "AMP–TPP",
-      "year": 2025,
-      "type": "Protocol",
-      "url": "https://osf.io/s9bqr"
-    },
-    {
-      "title": "Preregistration · study 2",
-      "author": "AMP–TPP",
-      "year": 2025,
-      "type": "Protocol",
-      "url": "https://osf.io/3wqk8"
-    },
-    {
-      "title": "Preregistration · studies 1 and 2 without participants",
-      "author": "AMP–TPP",
-      "year": 2025,
-      "type": "Protocol",
-      "url": "https://osf.io/3gtqk"
-    },
-    {
-      "title": "Preregistration · study 3",
-      "author": "AMP–TPP",
-      "year": 2025,
-      "type": "Protocol",
-      "url": "https://osf.io/qkv6p"
-    }
-  ],
-  "Remote viewing": [
-    {
-      "title": "Information transmission under sensory shielding",
-      "author": "Targ & Puthoff",
-      "year": 1974,
-      "type": "Experiment",
-      "url": "https://www.nature.com/articles/251602a0"
-    },
-    {
-      "title": "Contextual cues in remote viewing transcripts",
-      "author": "Marks & Kammann",
-      "year": 1978,
-      "type": "Reanalysis",
-      "url": "https://www.nature.com/articles/274680a0"
-    },
-    {
-      "title": "Evaluation of US government remote viewing research",
-      "author": "American Institutes for Research",
-      "year": 1995,
-      "type": "Review",
-      "url": "https://irp.fas.org/program/collect/air1995.pdf"
-    },
-    {
-      "title": "STAR GATE · declassified documents",
-      "author": "CIA",
-      "year": null,
-      "type": "Archive",
-      "url": "https://www.cia.gov/readingroom/collection/stargate"
-    }
-  ],
-  "Mind and matter": [
-    {
-      "title": "Psychokinesis · human intention and random number generators",
-      "author": "Bösch et al.",
-      "year": 2006,
-      "type": "Review",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/16822162/"
-    },
-    {
-      "title": "Quantum randomness and intention · 12,571 participants",
-      "author": "Maier et al.",
-      "year": 2018,
-      "type": "Experiment",
-      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5872141/"
-    },
-    {
-      "title": "Conscious attention and double-slit interference · six experiments",
-      "author": "Radin et al.",
-      "year": 2012,
-      "type": "Experiment",
-      "url": "https://doi.org/10.4006/0836-1398-25.2.157"
-    },
-    {
-      "title": "Independent analysis of double-slit data",
-      "author": "Tremblay",
-      "year": 2019,
-      "type": "Reanalysis",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/30730911/"
-    },
-    {
-      "title": "Testing for false positives in the Radin double-slit experiment",
-      "author": "Walleczek & von Stillfried",
-      "year": 2019,
-      "type": "Experiment",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/31507481/"
-    }
-  ],
-  "Morphic resonance": [
-    {
-      "title": "Conditioned aversion in chicks · test of formative causation",
-      "author": "Sheldrake",
+      "title": "Distressing near-death experiences",
+      "author": "Greyson & Bush",
       "year": 1992,
-      "type": "Experiment",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/1341836/"
-    },
-    {
-      "title": "Conditioned aversion in chicks · alternative analysis of the same experiment",
-      "author": "Rose",
-      "year": 1992,
-      "type": "Reanalysis",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/1341837/"
-    },
-    {
-      "title": "Recognition of genuine and invented Chinese characters · 60 participants",
-      "author": "Robbins & Roe",
-      "year": 2010,
-      "type": "Experiment",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/20633840/"
-    },
-    {
-      "title": "Chinese characters · preference and identification tasks with 154 participants",
-      "author": "Vernon, Hitchman & Roe",
-      "year": 2021,
-      "type": "Experiment",
-      "url": "https://pure.northampton.ac.uk/en/publications/an-implicit-and-explicit-assessment-of-morphic-resonance-theory-u/"
-    },
-    {
-      "title": "Wordle performance by time of day · three studies of learning",
-      "author": "Black, Butzer & Sheldrake",
-      "year": 2026,
       "type": "Field study",
-      "url": "https://doi.org/10.31156/jaex.27438"
-    }
-  ],
-  "Distant intention": [
-    {
-      "title": "Double-blind test of water crystal formation",
-      "author": "Radin et al.",
-      "year": 2006,
-      "type": "Experiment",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/16979104/"
-    },
-    {
-      "title": "Intention, chocolate and self-reported mood",
-      "author": "Radin et al.",
-      "year": 2007,
-      "type": "Experiment",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/17905358/"
-    },
-    {
-      "title": "Distant intention and autonomic activity in cancer patients",
-      "author": "Radin et al.",
-      "year": 2008,
-      "type": "Experiment",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/18602616/"
-    }
-  ],
-  "Lucidity and end of life": [
-    {
-      "title": "Hospice dreams and visions · longitudinal study",
-      "author": "Kerr et al.",
-      "year": 2014,
-      "type": "Clinical study",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/24410369/"
-    },
-    {
-      "title": "Hospice dreams and visions · qualitative interviews",
-      "author": "Nosek et al.",
-      "year": 2015,
-      "type": "Clinical study",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/24443170/"
-    },
-    {
-      "title": "Caregiver accounts of lucid episodes in advanced dementia",
-      "author": "Karlawish et al.",
-      "year": 2024,
-      "type": "Field study",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/38134428/"
+      "level": "Exploratory",
+      "finding": "Describes three types of unpleasant NDE.",
+      "review": "abstract",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/1557473/"
     }
   ],
   "Brain and cognition": [
+    {
+      "title": "Hidden awareness in unresponsive patients · 353 patients at six centres",
+      "author": "Bodien et al.",
+      "year": 2024,
+      "type": "Clinical study",
+      "level": "Essential",
+      "finding": "One in four patients who showed no response to commands followed them mentally on fMRI or EEG. A negative scan proves little, since 62% of patients who did respond at the bedside also showed nothing.",
+      "review": "full",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/39141852/"
+    },
+    {
+      "title": "Two leading theories of consciousness tested head to head",
+      "author": "Cogitate Consortium",
+      "year": 2025,
+      "type": "Experiment",
+      "level": "Essential",
+      "finding": "Preregistered with the rival camps and run by neutral teams, with 256 participants. Neither theory passed all its own predictions.",
+      "review": "full",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40307561/"
+    },
+    {
+      "title": "Brain activation in unresponsive patients after acute injury",
+      "author": "Claassen et al.",
+      "year": 2019,
+      "type": "Clinical study",
+      "level": "Solid",
+      "finding": "15% of 104 unresponsive patients showed hidden responses, and they were more likely to recover independence.",
+      "review": "abstract",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/31242361/"
+    },
+    {
+      "title": "Willful brain activity in disorders of consciousness",
+      "author": "Monti et al.",
+      "year": 2010,
+      "type": "Clinical study",
+      "level": "Solid",
+      "finding": "5 of 54 patients could control their brain activity on request. One answered yes or no questions this way.",
+      "review": "abstract",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/20130250/"
+    },
+    {
+      "title": "Detecting awareness in the vegetative state",
+      "author": "Owen et al.",
+      "year": 2006,
+      "type": "Case report",
+      "level": "Solid",
+      "finding": "The single case that opened the field. A patient imagined playing tennis on request.",
+      "review": "abstract",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/16959998/"
+    },
+    {
+      "title": "Brain networks in adults living with one hemisphere",
+      "author": "Kliemann et al.",
+      "year": 2019,
+      "type": "Experiment",
+      "level": "Solid",
+      "finding": "Six people with half a brain removed kept the usual functional networks.",
+      "review": "abstract",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/31747608/"
+    },
     {
       "title": "Hydrocephalus in an independently functioning adult",
       "author": "Feuillet et al.",
       "year": 2007,
       "type": "Case report",
+      "level": "Cases and archives",
+      "review": "pending",
       "url": "https://pubmed.ncbi.nlm.nih.gov/17658396/"
     }
   ],
   "Altered states": [
     {
+      "title": "Two-way dialogue with people during lucid dreams",
+      "author": "Konkoly et al.",
+      "year": 2021,
+      "type": "Experiment",
+      "level": "Essential",
+      "finding": "Four independent laboratories with blind raters. In verified REM sleep there were 29 correct answers and 5 wrong ones to 158 questions. Most got no clear reply, and only 6 of 36 people managed it.",
+      "review": "full",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/33607035/"
+    },
+    {
       "title": "Psilocybin and mystical experiences under controlled conditions",
       "author": "Griffiths et al.",
       "year": 2006,
       "type": "Experiment",
+      "level": "Essential",
+      "finding": "Double-blind with an active comparison drug. Psilocybin produced mystical-type experiences still rated as deeply meaningful two months later.",
+      "review": "abstract",
       "url": "https://pubmed.ncbi.nlm.nih.gov/16826400/"
+    },
+    {
+      "title": "Psilocybin for depression and anxiety in life-threatening cancer",
+      "author": "Griffiths et al.",
+      "year": 2016,
+      "type": "Experiment",
+      "level": "Essential",
+      "finding": "Randomized and double-blind against a very low dose, 51 patients. About 80% still showed clinically significant improvement after six months, when there was no longer a comparison group.",
+      "review": "full",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/27909165/"
+    },
+    {
+      "title": "Psilocybin versus escitalopram for depression",
+      "author": "Carhart-Harris et al.",
+      "year": 2021,
+      "type": "Experiment",
+      "level": "Essential",
+      "finding": "Randomized and double-blind, 59 patients. No significant difference on the main outcome.",
+      "review": "abstract",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/33852780/"
+    },
+    {
+      "title": "Psilocybin desynchronizes the human brain",
+      "author": "Siegel et al.",
+      "year": 2024,
+      "type": "Experiment",
+      "level": "Solid",
+      "finding": "Randomized crossover with intensive scanning of only six people. Changes were strongest in the network linked to the sense of self.",
+      "review": "full",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/39020167/"
+    },
+    {
+      "title": "Brain effects of DMT measured with EEG and fMRI",
+      "author": "Timmermann et al.",
+      "year": 2023,
+      "type": "Experiment",
+      "level": "Solid",
+      "finding": "Placebo-controlled, 20 volunteers.",
+      "review": "abstract",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/36940333/"
     },
     {
       "title": "Meaning attributed to mystical experiences after 14 months",
       "author": "Griffiths et al.",
       "year": 2008,
       "type": "Clinical study",
+      "level": "Solid",
+      "finding": "58% rated it among the five most personally meaningful experiences of their lives.",
+      "review": "abstract",
       "url": "https://pubmed.ncbi.nlm.nih.gov/18593735/"
     },
     {
-      "title": "EEG during nondual experiences in meditators",
-      "author": "Berman & Stevens",
-      "year": 2015,
+      "title": "Gamma synchrony in long-term Buddhist meditators",
+      "author": "Lutz et al.",
+      "year": 2004,
       "type": "Experiment",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/25460236/"
+      "level": "Solid",
+      "finding": "Experienced practitioners generated unusually strong gamma activity during meditation.",
+      "review": "abstract",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/15534199/"
     },
     {
       "title": "EEG during meditation on unified compassionate awareness",
       "author": "Schoenberg et al.",
       "year": 2018,
       "type": "Experiment",
+      "level": "Exploratory",
+      "finding": "30 advanced meditators, without a control group.",
+      "review": "abstract",
       "url": "https://pubmed.ncbi.nlm.nih.gov/29169033/"
     },
     {
-      "title": "Awakening experiences inside and outside spiritual traditions · 161 reports",
-      "author": "Taylor",
-      "year": 2012,
-      "type": "Field study",
-      "url": "https://www.stevenmtaylor.com/wp-content/uploads/2016/07/trps-44-12-01-073.pdf"
-    },
-    {
-      "title": "Triggers and aftereffects of awakening experiences · thematic analysis of 90 accounts",
-      "author": "Taylor & Egeto-Szabo",
-      "year": 2017,
-      "type": "Field study",
-      "url": "https://www.stevenmtaylor.com/wp-content/uploads/2017/12/taylor-egeto-szabo-exploring-awakening-experiences.pdf"
-    },
-    {
-      "title": "Exceptional experiences reported by scientists and engineers",
-      "author": "Wahbeh et al.",
-      "year": 2018,
-      "type": "Survey",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/30415782/"
+      "title": "EEG during nondual experiences in meditators",
+      "author": "Berman & Stevens",
+      "year": 2015,
+      "type": "Experiment",
+      "level": "Exploratory",
+      "review": "pending",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/25460236/"
     },
     {
       "title": "Spiritual and religious experiences in Brazil · nationwide survey",
       "author": "Monteiro de Barros et al.",
       "year": 2025,
       "type": "Survey",
+      "level": "Exploratory",
+      "finding": "1,053 people. 92% reported at least one such experience.",
+      "review": "abstract",
       "url": "https://pubmed.ncbi.nlm.nih.gov/35382640/"
+    },
+    {
+      "title": "Exceptional experiences reported by scientists and engineers",
+      "author": "Wahbeh et al.",
+      "year": 2018,
+      "type": "Survey",
+      "level": "Exploratory",
+      "finding": "93% of scientists and engineers reported at least one, much like the general population.",
+      "review": "abstract",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/30415782/"
+    },
+    {
+      "title": "Triggers and aftereffects of awakening experiences · thematic analysis of 90 accounts",
+      "author": "Taylor & Egeto-Szabo",
+      "year": 2017,
+      "type": "Field study",
+      "level": "Exploratory",
+      "review": "pending",
+      "url": "https://www.stevenmtaylor.com/wp-content/uploads/2017/12/taylor-egeto-szabo-exploring-awakening-experiences.pdf"
+    },
+    {
+      "title": "Awakening experiences inside and outside spiritual traditions · 161 reports",
+      "author": "Taylor",
+      "year": 2012,
+      "type": "Field study",
+      "level": "Exploratory",
+      "review": "pending",
+      "url": "https://www.stevenmtaylor.com/wp-content/uploads/2016/07/trps-44-12-01-073.pdf"
     }
   ],
-  "Plant knowledge": [
+  "Mind and body": [
     {
-      "title": "Healing practices of a Peruvian shaman",
-      "author": "Luna",
-      "year": 1984,
-      "type": "Field study",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/6387284/"
-    },
-    {
-      "title": "Plants as teachers · interviews with four shamans in Iquitos",
-      "author": "Luna",
-      "year": 1984,
-      "type": "Field study",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/6492831/"
-    },
-    {
-      "title": "Shamans and scientists · three biologists’ accounts of ayahuasca sessions in Peru",
-      "author": "Narby",
-      "year": 1999,
-      "type": "Field report",
-      "url": "https://deoxyarchive.org/t/shamansci.html"
-    },
-    {
-      "title": "Teacher plants · interviews with 16 Peruvian Amazonian healers",
-      "author": "Berlowitz et al.",
-      "year": 2022,
-      "type": "Field study",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/34933085/"
-    },
-    {
-      "title": "Indigenous Amazonian medicine · perspectives of 13 healers in Peru",
-      "author": "Berlowitz et al.",
-      "year": 2025,
-      "type": "Field study",
-      "url": "https://doi.org/10.1371/journal.pgph.0003912"
-    },
-    {
-      "title": "Laboratory screening of 27 plants used by the Chayahuita against leishmaniasis",
-      "author": "Estevez et al.",
-      "year": 2007,
+      "title": "Mindfulness versus escitalopram for anxiety disorders",
+      "author": "Hoge et al.",
+      "year": 2023,
       "type": "Experiment",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/17889471/"
+      "level": "Essential",
+      "finding": "Randomized, 276 patients, assessed by blinded raters. An eight-week mindfulness course worked as well as the drug, with adverse events in 15% against 79%. There was no placebo group.",
+      "review": "full",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/36350591/"
     },
     {
-      "title": "Medical ethnobotany of the Chayahuita in the Paranapura basin",
-      "author": "Odonne et al.",
+      "title": "Tai chi and balance in Parkinson’s disease",
+      "author": "Li et al.",
+      "year": 2012,
+      "type": "Experiment",
+      "level": "Essential",
+      "finding": "Randomized, 195 patients, assessed by blinded raters. Tai chi improved balance more than resistance training or stretching.",
+      "review": "full",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/22316445/"
+    },
+    {
+      "title": "Voluntary influence on the immune response",
+      "author": "Kox et al.",
+      "year": 2014,
+      "type": "Experiment",
+      "level": "Solid",
+      "finding": "Randomized, 24 men, not blinded. Training in meditation, breathing and cold exposure halved several inflammatory signals after an injected toxin. It cannot tell which part of the training did it.",
+      "review": "full",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/24799686/"
+    },
+    {
+      "title": "Pain Reprocessing Therapy for chronic back pain",
+      "author": "Ashar et al.",
+      "year": 2022,
+      "type": "Experiment",
+      "level": "Solid",
+      "finding": "Randomized, 151 patients who learned to see their pain as a false alarm from the brain. 66% ended pain-free or nearly so, against 20% with an open placebo and 10% with usual care. Some authors have financial interests, and a correction to a table appeared in December 2026.",
+      "review": "full",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/34586357/"
+    }
+  ],
+  "Placebo": [
+    {
+      "title": "Open-label placebo in irritable bowel syndrome · 262 patients",
+      "author": "Lembo et al.",
+      "year": 2021,
+      "type": "Experiment",
+      "level": "Essential",
+      "finding": "Randomized, with a published protocol. People who knew they were taking a placebo improved more than those given no pills, and about as much as those given a hidden placebo. All outcomes were self-reported.",
+      "review": "full",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/33605656/"
+    },
+    {
+      "title": "Shoulder surgery, placebo surgery or no treatment",
+      "author": "Beard et al.",
+      "year": 2018,
+      "type": "Experiment",
+      "level": "Essential",
+      "finding": "Randomized, 313 patients at 32 UK hospitals. The real operation did no better than a simulated one. Both were slightly better than no treatment, by less than the authors consider important for patients.",
+      "review": "full",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/29169668/"
+    },
+    {
+      "title": "Meniscus surgery compared with simulated surgery",
+      "author": "Sihvonen et al.",
       "year": 2013,
-      "type": "Field study",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/23266276/"
+      "type": "Experiment",
+      "level": "Essential",
+      "finding": "Randomized and double-blind at several Finnish hospitals, 146 patients. Both groups improved by the same amount over a year.",
+      "review": "abstract",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/24369076/"
+    },
+    {
+      "title": "Placebo compared with no treatment · Cochrane review of 202 trials",
+      "author": "Hróbjartsson & Gøtzsche",
+      "year": 2010,
+      "type": "Review",
+      "level": "Essential",
+      "finding": "The key counterweight. No important effect on illness in general, but a possible one on what patients feel, above all pain and nausea. Only 16 trials had a low risk of bias.",
+      "review": "full",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/20091554/"
+    },
+    {
+      "title": "Knee arthroscopy compared with placebo surgery",
+      "author": "Moseley et al.",
+      "year": 2002,
+      "type": "Experiment",
+      "level": "Essential",
+      "finding": "Randomized and blinded, 180 patients with osteoarthritis. Surgery did no better than skin incisions alone at any point in two years. Nobody was left untreated, so it cannot show how much the placebo itself helped.",
+      "review": "abstract",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/12110735/"
+    },
+    {
+      "title": "Open-label placebos · meta-analysis of 60 randomized trials",
+      "author": "Fendel et al.",
+      "year": 2025,
+      "type": "Review",
+      "level": "Solid",
+      "finding": "Preregistered, 4,554 people. Placebos taken knowingly had a small to moderate effect on how people felt and almost none on objective measures. Only two trials had a low risk of bias.",
+      "review": "full",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40817381/"
+    },
+    {
+      "title": "Open-label placebo for chronic low back pain",
+      "author": "Carvalho et al.",
+      "year": 2016,
+      "type": "Experiment",
+      "level": "Solid",
+      "finding": "Randomized, 97 patients. Adding a placebo they knew about lowered pain by 1.5 points out of 10, against 0.2 with usual care alone.",
+      "review": "abstract",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/27755279/"
+    },
+    {
+      "title": "Placebo controls in surgery · review of 53 trials",
+      "author": "Wartolowska et al.",
+      "year": 2014,
+      "type": "Review",
+      "level": "Solid",
+      "finding": "Patients improved after simulated surgery in 74% of trials, and in 51% the real operation was no better. Covers only minor procedures, and improvement includes natural recovery.",
+      "review": "full",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/24850821/"
+    },
+    {
+      "title": "Placebos without deception in irritable bowel syndrome",
+      "author": "Kaptchuk et al.",
+      "year": 2010,
+      "type": "Experiment",
+      "level": "Solid",
+      "finding": "Randomized, 80 patients. The first test of an openly given placebo in this illness. It beat no treatment over three weeks.",
+      "review": "abstract",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/21203519/"
+    },
+    {
+      "title": "Antidepressants and placebo · trials submitted to the US regulator",
+      "author": "Kirsch et al.",
+      "year": 2008,
+      "type": "Review",
+      "level": "Solid",
+      "finding": "The difference between drug and placebo was small, and clinically meaningful only in the most severe depression. Covers four drugs.",
+      "review": "abstract",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/18303940/"
+    },
+    {
+      "title": "Placebo and the body’s own opioids",
+      "author": "Zubieta et al.",
+      "year": 2005,
+      "type": "Experiment",
+      "level": "Solid",
+      "finding": "Brain imaging showed the natural painkilling system switching on after a placebo, along with lower pain.",
+      "review": "abstract",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/16120776/"
+    },
+    {
+      "title": "Treatments given openly or in secret",
+      "author": "Colloca et al.",
+      "year": 2004,
+      "type": "Review",
+      "level": "Solid",
+      "finding": "Treatments for pain, anxiety and Parkinson’s disease worked less well when patients did not know they were receiving them.",
+      "review": "abstract",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/15488461/"
+    },
+    {
+      "title": "Teaching the immune system to respond to a flavour",
+      "author": "Goebel et al.",
+      "year": 2002,
+      "type": "Experiment",
+      "level": "Solid",
+      "finding": "Double-blind and placebo-controlled in healthy volunteers. After pairing a drink with an immunosuppressive drug, the drink alone lowered immune function.",
+      "review": "abstract",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/12468450/"
+    },
+    {
+      "title": "Placebo and dopamine release in Parkinson’s disease",
+      "author": "de la Fuente-Fernández et al.",
+      "year": 2001,
+      "type": "Experiment",
+      "level": "Solid",
+      "finding": "Brain scans showed a substantial release of dopamine in response to a placebo.",
+      "review": "abstract",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/11498597/"
+    },
+    {
+      "title": "Blocking the placebo effect after dental surgery",
+      "author": "Levine et al.",
+      "year": 1978,
+      "type": "Experiment",
+      "level": "Solid",
+      "finding": "Randomized and double-blind. Naloxone, which blocks the body’s own opioids, raised pain in those who had responded to a placebo.",
+      "review": "abstract",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/80579/"
+    },
+    {
+      "title": "Open-label placebo for back pain · five years later",
+      "author": "Carvalho et al.",
+      "year": 2021,
+      "type": "Clinical study",
+      "level": "Exploratory",
+      "finding": "Improvement lasted in 55 people and use of pain medication fell from 87% to 38%. Without a control group, natural recovery cannot be ruled out.",
+      "review": "abstract",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/33259459/"
+    },
+    {
+      "title": "The milkshake experiment",
+      "author": "Crum et al.",
+      "year": 2011,
+      "type": "Experiment",
+      "level": "Exploratory",
+      "finding": "46 people drank the same shake under two labels. The hunger hormone ghrelin fell more when they believed it was rich.",
+      "review": "abstract",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/21574706/"
     }
   ],
   "Spontaneous remission": [
-    {
-      "title": "Spontaneous Remission · annotated bibliography, all chapters and appendices",
-      "author": "Hirshberg & O’Regan",
-      "year": 1993,
-      "type": "Archive",
-      "url": "https://noetic.org/publication/spontaneous-remission-annotated-bibliography/"
-    },
-    {
-      "title": "Spontaneous Remission Database · searchable case reports",
-      "author": "Institute of Noetic Sciences",
-      "year": null,
-      "type": "Archive",
-      "url": "https://spontaneousremission.noetic.org/"
-    },
-    {
-      "title": "Spontaneous regression of cancer · 176 cases compiled by Everson and Cole",
-      "author": "Cole",
-      "year": 1976,
-      "type": "Review",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/799760/"
-    },
-    {
-      "title": "Cancer regression reports indexed in MEDLINE from 1988 to 2006",
-      "author": "Chodorowski et al.",
-      "year": 2007,
-      "type": "Review",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/17724923/"
-    },
     {
       "title": "Localized infant neuroblastoma · 44 of 93 observed infants with residual tumours showed regression",
       "author": "Hero et al.",
       "year": 2008,
       "type": "Clinical study",
+      "level": "Essential",
+      "finding": "Prospective trial. Tumours shrank without treatment in 44 of 93 infants, and survival matched that of treated patients.",
+      "review": "abstract",
       "url": "https://pubmed.ncbi.nlm.nih.gov/18349403/"
-    },
-    {
-      "title": "Regression of metastatic melanoma · 76 reported cases",
-      "author": "Kalialis et al.",
-      "year": 2009,
-      "type": "Review",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/19633580/"
     },
     {
       "title": "Nephrotic syndrome in idiopathic membranous nephropathy · remission in 104 of 328 patients initially receiving conservative care",
       "author": "Polanco et al.",
       "year": 2010,
       "type": "Clinical study",
+      "level": "Solid",
+      "finding": "Records from 14 Spanish centres. 104 of 328 patients went into complete or partial remission without immunosuppressive drugs, though most took blood pressure medication. Only 6 relapsed.",
+      "review": "full",
       "url": "https://pubmed.ncbi.nlm.nih.gov/20110379/"
+    },
+    {
+      "title": "Spontaneous remission of cancer · mechanisms and therapies",
+      "author": "Radha & Lopus",
+      "year": 2021,
+      "type": "Review",
+      "level": "Solid",
+      "finding": "Links remission to infection and immune activation, which have inspired approved treatments.",
+      "review": "abstract",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/34242964/"
+    },
+    {
+      "title": "Natural history of breast cancers found by screening",
+      "author": "Zahl et al.",
+      "year": 2008,
+      "type": "Field study",
+      "level": "Solid",
+      "finding": "Large Norwegian cohorts. Suggests that some screen-detected tumours regress, an interpretation that is still debated.",
+      "review": "abstract",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/19029493/"
     },
     {
       "title": "Liver cancer · spontaneous regression of hepatocellular carcinoma in 75 patients",
       "author": "Huz et al.",
       "year": 2012,
       "type": "Review",
+      "level": "Solid",
+      "finding": "Most explained cases followed a loss of blood supply or systemic inflammation.",
+      "review": "abstract",
       "url": "https://pubmed.ncbi.nlm.nih.gov/22762397/"
     },
     {
@@ -689,27 +690,94 @@
       "author": "Rashidi & Fisher",
       "year": 2015,
       "type": "Review",
+      "level": "Solid",
+      "finding": "Fever preceded 91% of remissions.",
+      "review": "abstract",
       "url": "https://pubmed.ncbi.nlm.nih.gov/25284494/"
     },
     {
-      "title": "Regression of mismatch repair-deficient colon cancer · case series",
-      "author": "Yokota et al.",
-      "year": 2021,
-      "type": "Case series",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/32858199/"
+      "title": "Regression of metastatic melanoma · 76 reported cases",
+      "author": "Kalialis et al.",
+      "year": 2009,
+      "type": "Review",
+      "level": "Solid",
+      "finding": "76 published cases since 1866, which shows how rare it is.",
+      "review": "abstract",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/19633580/"
+    },
+    {
+      "title": "Spontaneous regression of cancer · 176 cases compiled by Everson and Cole",
+      "author": "Cole",
+      "year": 1976,
+      "type": "Review",
+      "level": "Solid",
+      "finding": "The classic compilation, limited to cases with a confirmed diagnosis and no significant treatment.",
+      "review": "abstract",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/799760/"
+    },
+    {
+      "title": "Cancer regression reports indexed in MEDLINE from 1988 to 2006 (in Polish)",
+      "author": "Chodorowski et al.",
+      "year": 2007,
+      "type": "Review",
+      "level": "Exploratory",
+      "review": "pending",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17724923/"
     },
     {
       "title": "Head and neck squamous cell carcinoma · systematic review of eight cases",
       "author": "Lau & Ferozepurwalla",
       "year": 2024,
       "type": "Review",
+      "level": "Exploratory",
+      "finding": "Only eight cases found.",
+      "review": "abstract",
       "url": "https://pubmed.ncbi.nlm.nih.gov/39582210/"
+    },
+    {
+      "title": "Regression of mismatch repair-deficient colon cancer · case series",
+      "author": "Yokota et al.",
+      "year": 2021,
+      "type": "Case series",
+      "level": "Cases and archives",
+      "review": "pending",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/32858199/"
+    },
+    {
+      "title": "Complete remission of metastatic lung cancer · case and review",
+      "author": "Kappauf et al.",
+      "year": 1997,
+      "type": "Case report",
+      "level": "Cases and archives",
+      "finding": "Confirmed by biopsy and lasting more than five years.",
+      "review": "abstract",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/9402178/"
+    },
+    {
+      "title": "Spontaneous Remission · annotated bibliography, all chapters and appendices",
+      "author": "Hirshberg & O’Regan",
+      "year": 1993,
+      "type": "Archive",
+      "level": "Cases and archives",
+      "review": "pending",
+      "url": "https://noetic.org/publication/spontaneous-remission-annotated-bibliography/"
+    },
+    {
+      "title": "Spontaneous Remission Database · searchable case reports",
+      "author": "Institute of Noetic Sciences",
+      "year": null,
+      "type": "Archive",
+      "level": "Cases and archives",
+      "review": "pending",
+      "url": "https://spontaneousremission.noetic.org/"
     },
     {
       "title": "Annotated bibliography · contents and disease index (PDF)",
       "author": "Hirshberg & O’Regan",
       "year": 1993,
       "type": "Archive",
+      "level": "Cases and archives",
+      "review": "pending",
       "url": "https://noetic.org/wp-content/uploads/2020/10/SRB-TOC.pdf"
     },
     {
@@ -717,6 +785,8 @@
       "author": "Hirshberg & O’Regan",
       "year": 1993,
       "type": "Archive",
+      "level": "Cases and archives",
+      "review": "pending",
       "url": "https://noetic.org/wp-content/uploads/2020/10/SRB-intro.pdf"
     },
     {
@@ -724,6 +794,8 @@
       "author": "Hirshberg & O’Regan",
       "year": 1993,
       "type": "Archive",
+      "level": "Cases and archives",
+      "review": "pending",
       "url": "https://noetic.org/wp-content/uploads/2020/10/SRB-chapter1.pdf"
     },
     {
@@ -731,6 +803,8 @@
       "author": "Hirshberg & O’Regan",
       "year": 1993,
       "type": "Archive",
+      "level": "Cases and archives",
+      "review": "pending",
       "url": "https://noetic.org/wp-content/uploads/2020/10/SRB-chapter2.pdf"
     },
     {
@@ -738,6 +812,8 @@
       "author": "Hirshberg & O’Regan",
       "year": 1993,
       "type": "Archive",
+      "level": "Cases and archives",
+      "review": "pending",
       "url": "https://noetic.org/wp-content/uploads/2020/10/SRB-chapter3.pdf"
     },
     {
@@ -745,6 +821,8 @@
       "author": "Hirshberg & O’Regan",
       "year": 1993,
       "type": "Archive",
+      "level": "Cases and archives",
+      "review": "pending",
       "url": "https://noetic.org/wp-content/uploads/2020/10/SRB-chapter4.pdf"
     },
     {
@@ -752,6 +830,8 @@
       "author": "Hirshberg & O’Regan",
       "year": 1993,
       "type": "Archive",
+      "level": "Cases and archives",
+      "review": "pending",
       "url": "https://noetic.org/wp-content/uploads/2020/10/SRB-chapter5.pdf"
     },
     {
@@ -759,6 +839,8 @@
       "author": "Hirshberg & O’Regan",
       "year": 1993,
       "type": "Archive",
+      "level": "Cases and archives",
+      "review": "pending",
       "url": "https://noetic.org/wp-content/uploads/2020/10/SRB-chapter6.pdf"
     },
     {
@@ -766,6 +848,8 @@
       "author": "Hirshberg & O’Regan",
       "year": 1993,
       "type": "Archive",
+      "level": "Cases and archives",
+      "review": "pending",
       "url": "https://noetic.org/wp-content/uploads/2020/10/SRB-chapter7.pdf"
     },
     {
@@ -773,6 +857,8 @@
       "author": "Hirshberg & O’Regan",
       "year": 1993,
       "type": "Archive",
+      "level": "Cases and archives",
+      "review": "pending",
       "url": "https://noetic.org/wp-content/uploads/2020/10/SRB-chapter8.pdf"
     },
     {
@@ -780,6 +866,8 @@
       "author": "Hirshberg & O’Regan",
       "year": 1993,
       "type": "Archive",
+      "level": "Cases and archives",
+      "review": "pending",
       "url": "https://noetic.org/wp-content/uploads/2020/10/SRB-chapter9.pdf"
     },
     {
@@ -787,6 +875,8 @@
       "author": "Hirshberg & O’Regan",
       "year": 1993,
       "type": "Archive",
+      "level": "Cases and archives",
+      "review": "pending",
       "url": "https://noetic.org/wp-content/uploads/2020/10/SRB-chapter10.pdf"
     },
     {
@@ -794,6 +884,8 @@
       "author": "Hirshberg & O’Regan",
       "year": 1993,
       "type": "Archive",
+      "level": "Cases and archives",
+      "review": "pending",
       "url": "https://noetic.org/wp-content/uploads/2020/10/SRB-chapter11.pdf"
     },
     {
@@ -801,6 +893,8 @@
       "author": "Hirshberg & O’Regan",
       "year": 1993,
       "type": "Archive",
+      "level": "Cases and archives",
+      "review": "pending",
       "url": "https://noetic.org/wp-content/uploads/2020/10/SRB-chapter12.pdf"
     },
     {
@@ -808,6 +902,8 @@
       "author": "Hirshberg & O’Regan",
       "year": 1993,
       "type": "Archive",
+      "level": "Cases and archives",
+      "review": "pending",
       "url": "https://noetic.org/wp-content/uploads/2020/10/SRB-chapter13.pdf"
     },
     {
@@ -815,6 +911,8 @@
       "author": "Hirshberg & O’Regan",
       "year": 1993,
       "type": "Archive",
+      "level": "Cases and archives",
+      "review": "pending",
       "url": "https://noetic.org/wp-content/uploads/2020/10/SRB-chapter14.pdf"
     },
     {
@@ -822,6 +920,8 @@
       "author": "Hirshberg & O’Regan",
       "year": 1993,
       "type": "Archive",
+      "level": "Cases and archives",
+      "review": "pending",
       "url": "https://noetic.org/wp-content/uploads/2020/10/SRB-chapter15.pdf"
     },
     {
@@ -829,6 +929,8 @@
       "author": "Hirshberg & O’Regan",
       "year": 1993,
       "type": "Archive",
+      "level": "Cases and archives",
+      "review": "pending",
       "url": "https://noetic.org/wp-content/uploads/2020/10/SRB-chapter16.pdf"
     },
     {
@@ -836,6 +938,8 @@
       "author": "Hirshberg & O’Regan",
       "year": 1993,
       "type": "Archive",
+      "level": "Cases and archives",
+      "review": "pending",
       "url": "https://noetic.org/wp-content/uploads/2020/10/SRB-chapter17.pdf"
     },
     {
@@ -843,6 +947,8 @@
       "author": "Hirshberg & O’Regan",
       "year": 1993,
       "type": "Archive",
+      "level": "Cases and archives",
+      "review": "pending",
       "url": "https://noetic.org/wp-content/uploads/2020/10/SRB-chapter18.pdf"
     },
     {
@@ -850,6 +956,8 @@
       "author": "Hirshberg & O’Regan",
       "year": 1993,
       "type": "Archive",
+      "level": "Cases and archives",
+      "review": "pending",
       "url": "https://noetic.org/wp-content/uploads/2020/10/SRB-chapter19.pdf"
     },
     {
@@ -857,15 +965,1004 @@
       "author": "Hirshberg & O’Regan",
       "year": 1993,
       "type": "Archive",
+      "level": "Cases and archives",
+      "review": "pending",
       "url": "https://noetic.org/wp-content/uploads/2020/10/SRB-App1.pdf"
     }
   ],
-  "Research archives": [
+  "Plant knowledge": [
+    {
+      "title": "Traditional medicine across three unrelated floras",
+      "author": "Saslis-Lagoudakis et al.",
+      "year": 2012,
+      "type": "Reanalysis",
+      "level": "Essential",
+      "finding": "Data on about 20,000 species. Distant cultures used related plants for the same conditions, and those groups held more plants with proven drugs than expected by chance.",
+      "review": "full",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/22984175/"
+    },
+    {
+      "title": "Ayahuasca for treatment-resistant depression",
+      "author": "Palhano-Fontes et al.",
+      "year": 2019,
+      "type": "Experiment",
+      "level": "Solid",
+      "finding": "Randomized, double-blind and placebo-controlled, 29 patients. 64% responded after a week, against 27% with placebo.",
+      "review": "abstract",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/29903051/"
+    },
+    {
+      "title": "Laboratory screening of 27 plants used by the Chayahuita against leishmaniasis",
+      "author": "Estevez et al.",
+      "year": 2007,
+      "type": "Experiment",
+      "level": "Solid",
+      "finding": "Two of the 27 species showed good activity in the laboratory.",
+      "review": "abstract",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17889471/"
+    },
+    {
+      "title": "Medical ethnobotany of the Chayahuita in the Paranapura basin",
+      "author": "Odonne et al.",
+      "year": 2013,
+      "type": "Field study",
+      "level": "Solid",
+      "finding": "Documents 274 species and 541 therapeutic uses.",
+      "review": "abstract",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/23266276/"
+    },
+    {
+      "title": "Indigenous Amazonian medicine · perspectives of 13 healers in Peru",
+      "author": "Berlowitz et al.",
+      "year": 2025,
+      "type": "Field study",
+      "level": "Exploratory",
+      "review": "pending",
+      "url": "https://doi.org/10.1371/journal.pgph.0003912"
+    },
+    {
+      "title": "Teacher plants · interviews with 16 Peruvian Amazonian healers",
+      "author": "Berlowitz et al.",
+      "year": 2022,
+      "type": "Field study",
+      "level": "Exploratory",
+      "review": "pending",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/34933085/"
+    },
+    {
+      "title": "Plants as teachers · interviews with four shamans in Iquitos",
+      "author": "Luna",
+      "year": 1984,
+      "type": "Field study",
+      "level": "Exploratory",
+      "review": "pending",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/6492831/"
+    },
+    {
+      "title": "Healing practices of a Peruvian shaman",
+      "author": "Luna",
+      "year": 1984,
+      "type": "Field study",
+      "level": "Exploratory",
+      "review": "pending",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/6387284/"
+    },
+    {
+      "title": "Shamans and scientists · three biologists’ accounts of ayahuasca sessions in Peru",
+      "author": "Narby",
+      "year": 1999,
+      "type": "Field report",
+      "level": "Cases and archives",
+      "review": "pending",
+      "url": "https://deoxyarchive.org/t/shamansci.html"
+    }
+  ],
+  "Distant intention": [
+    {
+      "title": "Prayer for heart surgery patients · 1,802 patients in six hospitals",
+      "author": "Benson et al.",
+      "year": 2006,
+      "type": "Experiment",
+      "level": "Essential",
+      "finding": "Randomized. Prayer made no difference, and patients who knew they were prayed for had more complications.",
+      "review": "abstract",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/16569567/"
+    },
+    {
+      "title": "Prayer for the alleviation of ill health · Cochrane review",
+      "author": "Roberts et al.",
+      "year": 2009,
+      "type": "Review",
+      "level": "Essential",
+      "finding": "Ten randomized trials with 7,646 patients. No clear effect overall, and every trial had at least a moderate risk of bias.",
+      "review": "full",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/19370557/"
+    },
+    {
+      "title": "Distant intention and the feeling of being stared at · two meta-analyses",
+      "author": "Schmidt et al.",
+      "year": 2004,
+      "type": "Review",
+      "level": "Solid",
+      "finding": "Small significant effects overall. The seven best intention studies showed none.",
+      "review": "abstract",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/15142304/"
+    },
+    {
+      "title": "Distant healing · systematic review of randomized trials",
+      "author": "Astin et al.",
+      "year": 2000,
+      "type": "Review",
+      "level": "Solid",
+      "finding": "13 of 23 trials reported benefits. The authors found the methods too weak to conclude.",
+      "review": "abstract",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/10836918/"
+    },
+    {
+      "title": "Prayer in a coronary care unit · 393 patients",
+      "author": "Byrd",
+      "year": 1988,
+      "type": "Experiment",
+      "level": "Solid",
+      "finding": "Randomized and double-blind. Reported a benefit. A trial with 1,802 patients later found none.",
+      "review": "abstract",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/3393937/"
+    },
+    {
+      "title": "Can Therapeutic Touch practitioners sense a hand?",
+      "author": "Rosa et al.",
+      "year": 1998,
+      "type": "Experiment",
+      "level": "Solid",
+      "finding": "Blinded, 21 practitioners. They were right 44% of the time, no better than chance.",
+      "review": "abstract",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/9533499/"
+    },
+    {
+      "title": "Distant intention and autonomic activity in cancer patients",
+      "author": "Radin et al.",
+      "year": 2008,
+      "type": "Experiment",
+      "level": "Exploratory",
+      "finding": "Skin conductance rose during distant intention. The comparison between groups was not significant.",
+      "review": "abstract",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/18602616/"
+    },
+    {
+      "title": "Intention, chocolate and self-reported mood",
+      "author": "Radin et al.",
+      "year": 2007,
+      "type": "Experiment",
+      "level": "Exploratory",
+      "finding": "Randomized and double-blind, 62 participants. A weak overall effect (P = .04), not independently confirmed.",
+      "review": "abstract",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17905358/"
+    },
+    {
+      "title": "Double-blind test of water crystal formation",
+      "author": "Radin et al.",
+      "year": 2006,
+      "type": "Experiment",
+      "level": "Exploratory",
+      "finding": "A pilot that scored how beautiful the crystals looked.",
+      "review": "abstract",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/16979104/"
+    }
+  ],
+  "Telepathy": [
+    {
+      "title": "Ganzfeld experiments from 1974 to 2020 · registered meta-analysis",
+      "author": "Tressoldi & Storm",
+      "year": 2024,
+      "type": "Review",
+      "level": "Solid",
+      "finding": "Registered before analysis, 78 studies. Hits about 7 points above chance, an effect that passed four tests for publication bias. Most studies were too small to be reliable, and one of the three reviewers did not approve the paper.",
+      "review": "full",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38813059/"
+    },
+    {
+      "title": "Ganzfeld replication studies · meta-analysis",
+      "author": "Milton & Wiseman",
+      "year": 1999,
+      "type": "Review",
+      "level": "Solid",
+      "finding": "30 studies from 7 laboratories using stricter rules. No significant effect.",
+      "review": "abstract",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/10414223/"
+    },
+    {
+      "title": "Free-response studies from 1992 to 2008 · meta-analysis",
+      "author": "Storm et al.",
+      "year": 2010,
+      "type": "Review",
+      "level": "Solid",
+      "finding": "29 Ganzfeld studies gave a small positive effect. Studies without such techniques gave none.",
+      "review": "abstract",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/20565164/"
+    },
+    {
+      "title": "Brain imaging test of telepathy and precognition",
+      "author": "Moulton & Kosslyn",
+      "year": 2008,
+      "type": "Experiment",
+      "level": "Solid",
+      "finding": "The brain responded identically to psi and non-psi images.",
+      "review": "abstract",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/18095790/"
+    },
+    {
+      "title": "The original automated Ganzfeld experiments",
+      "author": "Bem & Honorton",
+      "year": 1994,
+      "type": "Review",
+      "level": "Solid",
+      "finding": "Reviews earlier results and adds 11 new studies, run under rules agreed with a leading sceptic. The results were positive.",
+      "review": "abstract",
+      "url": "https://doi.org/10.1037/0033-2909.115.1.4"
+    },
+    {
+      "title": "Telephone telepathy replication · 397 valid calls",
+      "author": "Schmidt et al.",
+      "year": 2004,
+      "type": "Experiment",
+      "level": "Exploratory",
+      "finding": "Tighter controls than the original. 26.7% correct, with 25% expected by chance.",
+      "review": "abstract",
+      "url": "https://www.researchgate.net/publication/245967164_DO_YOU_KNOW_WHO_IS_ON_THE_PHONE_REPLICATION_OF_AN_EXPERIMENT_ON_TELEPHONE_TELEPATHY"
+    },
+    {
+      "title": "Videotaped telephone telepathy · 271 trials",
+      "author": "Sheldrake & Smart",
+      "year": 2003,
+      "type": "Experiment",
+      "level": "Exploratory",
+      "finding": "Only four people took part. 45% correct, with 25% expected by chance. They did well with familiar callers and at chance with strangers. The earliest trials were less well controlled.",
+      "review": "full",
+      "url": "https://sheldrake.org/research/telepathy/videotaped-experiments-on-telephone-telepathy"
+    },
+    {
+      "title": "EEG correlations between isolated participants",
+      "author": "Radin",
+      "year": 2017,
+      "type": "Reanalysis",
+      "level": "Exploratory",
+      "finding": "A later analysis of data that had already been published.",
+      "review": "abstract",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5490474/"
+    },
+    {
+      "title": "Multisite Ganzfeld data · methods paper archive",
+      "author": "Marcusson-Clavertz et al.",
+      "year": 2026,
+      "type": "Dataset",
+      "level": "Cases and archives",
+      "finding": "Open raw data from an ongoing study in several laboratories.",
+      "review": "abstract",
+      "url": "https://zenodo.org/records/18984453"
+    }
+  ],
+  "Precognition": [
+    {
+      "title": "Multilab replication of Bem’s precognition task",
+      "author": "Transparent Psi Project",
+      "year": 2023,
+      "type": "Experiment",
+      "level": "Essential",
+      "finding": "Designed by 29 experts from both sides and run by 10 laboratories with 2,115 people and an external audit. 49.89% correct guesses, with 50% expected. Bem’s result was not replicated.",
+      "review": "full",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9890107/"
+    },
+    {
+      "title": "Precognition replication with experimental controls",
+      "author": "AMP–TPP",
+      "year": 2025,
+      "type": "Experiment",
+      "level": "Essential",
+      "finding": "26,483 participants in three studies. A small anomaly opposite to the prediction appeared twice, then vanished in the largest study.",
+      "review": "full",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12588471/"
+    },
+    {
+      "title": "Correcting the past · replication experiments",
+      "author": "Galak et al.",
+      "year": 2012,
+      "type": "Experiment",
+      "level": "Essential",
+      "finding": "Seven experiments with 3,289 participants. No effect.",
+      "review": "abstract",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/22924750/"
+    },
+    {
+      "title": "Feeling the future · nine experiments",
+      "author": "Bem",
+      "year": 2011,
+      "type": "Experiment",
+      "level": "Solid",
+      "finding": "The study that started the debate. Eight of its nine experiments were positive, but large replications failed.",
+      "review": "abstract",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/21280961/"
+    },
+    {
+      "title": "Anticipation of random events · meta-analysis of 90 experiments",
+      "author": "Bem et al.",
+      "year": 2015,
+      "type": "Review",
+      "level": "Solid",
+      "finding": "Positive overall and in independent replications. Published before the largest replications failed.",
+      "review": "abstract",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/26834996/"
+    },
+    {
+      "title": "Large-scale replication of Bem’s experiment",
+      "author": "Muhmenthaler et al.",
+      "year": 2024,
+      "type": "Experiment",
+      "level": "Solid",
+      "finding": "Three of Bem’s experiments repeated online with more than 2,000 people. No precognition effect.",
+      "review": "abstract",
+      "url": "https://doi.org/10.1037/cns0000342"
+    },
+    {
+      "title": "Precognition in the Ganzfeld with selected participants",
+      "author": "Watt et al.",
+      "year": 2020,
+      "type": "Experiment",
+      "level": "Solid",
+      "finding": "Preregistered, 60 trials. 37% correct, with 25% expected by chance.",
+      "review": "abstract",
+      "url": "https://www.research.ed.ac.uk/en/publications/testing-precognition-and-altered-state-of-consciousness-with-sele/"
+    },
+    {
+      "title": "Physiological anticipation · updated meta-analysis",
+      "author": "Duggan & Tressoldi",
+      "year": 2018,
+      "type": "Review",
+      "level": "Solid",
+      "finding": "Positive effect, also in the preregistered studies.",
+      "review": "abstract",
+      "url": "https://doi.org/10.12688/f1000research.14330.2"
+    },
+    {
+      "title": "Physiological anticipation before unpredictable stimuli",
+      "author": "Mossbridge et al.",
+      "year": 2012,
+      "type": "Review",
+      "level": "Solid",
+      "finding": "26 reports with a small positive effect. The authors ask for replications across laboratories.",
+      "review": "abstract",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/23109927/"
+    },
+    {
+      "title": "Three unsuccessful replications of retroactive recall",
+      "author": "Ritchie et al.",
+      "year": 2012,
+      "type": "Experiment",
+      "level": "Solid",
+      "finding": "Preregistered, 150 participants. No effect.",
+      "review": "abstract",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/22432019/"
+    },
+    {
+      "title": "Why psychologists must change the way they analyze data",
+      "author": "Wagenmakers et al.",
+      "year": 2011,
+      "type": "Reanalysis",
+      "level": "Solid",
+      "finding": "Reanalysis of Bem’s data that finds weak or no evidence.",
+      "review": "abstract",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/21280965/"
+    },
+    {
+      "title": "Intuition through time · presentiment testing",
+      "author": "Radin et al.",
+      "year": 2009,
+      "type": "Experiment",
+      "level": "Exploratory",
+      "review": "pending",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/19608110/"
+    },
+    {
+      "title": "EEG before unpredictable stimuli in meditators and non-meditators",
+      "author": "Radin et al.",
+      "year": 2011,
+      "type": "Experiment",
+      "level": "Exploratory",
+      "finding": "Eight meditators and eight controls.",
+      "review": "abstract",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/21907152/"
+    },
+    {
+      "title": "Raw trial results and logs",
+      "author": "Transparent Psi Project",
+      "year": 2023,
+      "type": "Dataset",
+      "level": "Cases and archives",
+      "review": "pending",
+      "url": "https://github.com/kekecsz/transparent-psi-results"
+    },
+    {
+      "title": "Replication project · experimental data",
+      "author": "AMP–TPP",
+      "year": 2025,
+      "type": "Dataset",
+      "level": "Cases and archives",
+      "review": "pending",
+      "url": "https://osf.io/68wy2/files"
+    },
+    {
+      "title": "Replication project · statistical analysis scripts",
+      "author": "AMP–TPP",
+      "year": 2025,
+      "type": "Code",
+      "level": "Cases and archives",
+      "review": "pending",
+      "url": "https://osf.io/k5fnx/files"
+    },
+    {
+      "title": "Preregistration · study 1",
+      "author": "AMP–TPP",
+      "year": 2025,
+      "type": "Protocol",
+      "level": "Cases and archives",
+      "review": "pending",
+      "url": "https://osf.io/s9bqr"
+    },
+    {
+      "title": "Preregistration · study 2",
+      "author": "AMP–TPP",
+      "year": 2025,
+      "type": "Protocol",
+      "level": "Cases and archives",
+      "review": "pending",
+      "url": "https://osf.io/3wqk8"
+    },
+    {
+      "title": "Preregistration · studies 1 and 2 without participants",
+      "author": "AMP–TPP",
+      "year": 2025,
+      "type": "Protocol",
+      "level": "Cases and archives",
+      "review": "pending",
+      "url": "https://osf.io/3gtqk"
+    },
+    {
+      "title": "Preregistration · study 3",
+      "author": "AMP–TPP",
+      "year": 2025,
+      "type": "Protocol",
+      "level": "Cases and archives",
+      "review": "pending",
+      "url": "https://osf.io/qkv6p"
+    }
+  ],
+  "Mind and matter": [
+    {
+      "title": "Quantum randomness and intention · 12,571 participants",
+      "author": "Maier et al.",
+      "year": 2018,
+      "type": "Experiment",
+      "level": "Essential",
+      "finding": "People were put in a relaxed, optimistic mood without being told to influence the device. 50.02% positive outcomes, strong evidence against an effect.",
+      "review": "full",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5872141/"
+    },
+    {
+      "title": "Psychokinesis · human intention and random number generators",
+      "author": "Bösch et al.",
+      "year": 2006,
+      "type": "Review",
+      "level": "Solid",
+      "finding": "380 studies with a very small positive effect, which publication bias could explain.",
+      "review": "abstract",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/16822162/"
+    },
+    {
+      "title": "Testing for false positives in the Radin double-slit experiment",
+      "author": "Walleczek & von Stillfried",
+      "year": 2019,
+      "type": "Experiment",
+      "level": "Solid",
+      "finding": "10,000 trials run blind by the original investigator, with the analysis fixed in advance. The effect did not appear, and the equipment gave a false positive with nobody present.",
+      "review": "full",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/31507481/"
+    },
+    {
+      "title": "Independent analysis of double-slit data",
+      "author": "Tremblay",
+      "year": 2019,
+      "type": "Reanalysis",
+      "level": "Solid",
+      "finding": "Small anomalies in the predicted direction, but also in the control data.",
+      "review": "abstract",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/30730911/"
+    },
+    {
+      "title": "Conscious attention and double-slit interference · six experiments",
+      "author": "Radin et al.",
+      "year": 2012,
+      "type": "Experiment",
+      "level": "Exploratory",
+      "finding": "The original positive claim. A commissioned replication did not confirm it.",
+      "review": "abstract",
+      "url": "https://doi.org/10.4006/0836-1398-25.2.157"
+    }
+  ],
+  "Lucidity and end of life": [
+    {
+      "title": "Lucid episodes recorded on video in advanced dementia",
+      "author": "Gilmore-Bykovskyi et al.",
+      "year": 2025,
+      "type": "Clinical study",
+      "level": "Solid",
+      "finding": "1,433 hours of observation. Nine validated episodes in 3 of 20 patients, between nine days and 20 months before death.",
+      "review": "full",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40748700/"
+    },
+    {
+      "title": "Types of lucid episode in late-stage dementia",
+      "author": "Griffin et al.",
+      "year": 2024,
+      "type": "Field study",
+      "level": "Solid",
+      "finding": "279 episodes described by caregivers. Not all of them signalled imminent death.",
+      "review": "abstract",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38305566/"
+    },
+    {
+      "title": "Hospice dreams and visions · longitudinal study",
+      "author": "Kerr et al.",
+      "year": 2014,
+      "type": "Clinical study",
+      "level": "Solid",
+      "finding": "59 patients. Dreams of deceased loved ones became more frequent and comforting as death approached.",
+      "review": "abstract",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/24410369/"
+    },
+    {
+      "title": "Paradoxical lucidity in severe dementia",
+      "author": "Mashour et al.",
+      "year": 2019,
+      "type": "Review",
+      "level": "Solid",
+      "finding": "Argues that some cognitive function may be recoverable, if the episodes are confirmed.",
+      "review": "abstract",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/31229433/"
+    },
+    {
+      "title": "Lucidity before death in dementia · 124 reported cases",
+      "author": "Batthyány & Greyson",
+      "year": 2021,
+      "type": "Field study",
+      "level": "Exploratory",
+      "finding": "Witnesses reported complete recovery in more than 80%. Based on selected reports.",
+      "review": "abstract",
+      "url": "https://doi.org/10.1037/cns0000259"
+    },
+    {
+      "title": "Circumstances of terminal lucidity in adults",
+      "author": "Roe et al.",
+      "year": 2026,
+      "type": "Field study",
+      "level": "Exploratory",
+      "finding": "35 accounts from caregivers and health staff.",
+      "review": "abstract",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43135025/"
+    },
+    {
+      "title": "Caregiver accounts of lucid episodes in advanced dementia",
+      "author": "Karlawish et al.",
+      "year": 2024,
+      "type": "Field study",
+      "level": "Exploratory",
+      "finding": "Most caregivers described at least one episode.",
+      "review": "abstract",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38134428/"
+    },
+    {
+      "title": "Hospice dreams and visions · qualitative interviews",
+      "author": "Nosek et al.",
+      "year": 2015,
+      "type": "Clinical study",
+      "level": "Exploratory",
+      "review": "pending",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/24443170/"
+    },
+    {
+      "title": "Terminal lucidity · historical case collection",
+      "author": "Nahm et al.",
+      "year": 2012,
+      "type": "Review",
+      "level": "Cases and archives",
+      "finding": "Cases from 250 years of medical literature.",
+      "review": "abstract",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/21764150/"
+    }
+  ],
+  "Mediumship": [
+    {
+      "title": "Information reported by mediums · meta-analysis of 18 experiments",
+      "author": "Sarraf et al.",
+      "year": 2021,
+      "type": "Review",
+      "level": "Solid",
+      "finding": "18 experiments with accuracy above chance. Most are small and come from a few research groups.",
+      "review": "abstract",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/32660815/"
+    },
+    {
+      "title": "100 readings with three levels of blinding",
+      "author": "Tressoldi et al.",
+      "year": 2025,
+      "type": "Experiment",
+      "level": "Solid",
+      "finding": "65% of readings correctly matched, with 50% expected by chance.",
+      "review": "abstract",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/36507932/"
+    },
+    {
+      "title": "Mediumship accuracy under a triple-blind protocol",
+      "author": "Tressoldi et al.",
+      "year": 2022,
+      "type": "Experiment",
+      "level": "Solid",
+      "finding": "38 readings. 66% correctly matched, with 50% expected by chance.",
+      "review": "abstract",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/34147342/"
+    },
+    {
+      "title": "Mediumistic letters under controlled conditions · 94 sitters",
+      "author": "Freire et al.",
+      "year": 2022,
+      "type": "Experiment",
+      "level": "Solid",
+      "finding": "Blinded. The letters fitted no better than control letters.",
+      "review": "abstract",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/32917531/"
+    },
+    {
+      "title": "Blinded mediumship readings · replication and extension",
+      "author": "Beischel et al.",
+      "year": 2015,
+      "type": "Experiment",
+      "level": "Solid",
+      "finding": "86 readings by 20 mediums under blinded conditions. Sitters picked their own reading 65.5% of the time, with 50% expected by chance. The first of the two experiments was not significant alone, and 9 of 40 ratings were never returned.",
+      "review": "full",
+      "url": "https://www.windbridge.org/papers/BeischelEXPLORE2015vol11.pdf"
+    },
+    {
+      "title": "Matching readings to deceased individuals",
+      "author": "Kelly & Arcangel",
+      "year": 2011,
+      "type": "Experiment",
+      "level": "Solid",
+      "finding": "The first study found nothing. The second and larger one was highly significant.",
+      "review": "abstract",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/21206241/"
+    },
+    {
+      "title": "Triple-blind readings with a proxy sitter",
+      "author": "Beischel & Schwartz",
+      "year": 2007,
+      "type": "Experiment",
+      "level": "Solid",
+      "finding": "Eight mediums and eight sitters, with positive results.",
+      "review": "abstract",
+      "url": "https://www.windbridge.org/papers/BeischelEXPLORE2007vol3.pdf"
+    },
+    {
+      "title": "Controlled tests of professional mediums",
+      "author": "O’Keeffe & Wiseman",
+      "year": 2005,
+      "type": "Experiment",
+      "level": "Solid",
+      "finding": "No evidence of mediumistic ability.",
+      "review": "abstract",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/15969829/"
+    },
+    {
+      "title": "Photograph classification by mediums and controls",
+      "author": "Delorme et al.",
+      "year": 2020,
+      "type": "Experiment",
+      "level": "Exploratory",
+      "finding": "Accuracy above chance came mainly from the controls, not the mediums.",
+      "review": "abstract",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/33166828/"
+    },
+    {
+      "title": "EEG during reported communication with the deceased",
+      "author": "Delorme et al.",
+      "year": 2013,
+      "type": "Experiment",
+      "level": "Exploratory",
+      "finding": "Six mediums. Brain activity differed between mental states, possibly because of muscle activity.",
+      "review": "abstract",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/24312063/"
+    },
+    {
+      "title": "One letter attributed to Chico Xavier",
+      "author": "Paraná et al.",
+      "year": 2019,
+      "type": "Case report",
+      "level": "Cases and archives",
+      "finding": "All 29 verifiable details were rated correct. A single uncontrolled case.",
+      "review": "abstract",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/31158111/"
+    }
+  ],
+  "Past-life memories": [
+    {
+      "title": "Reported past-life memories · scoping review of 78 studies",
+      "author": "Moraes et al.",
+      "year": 2022,
+      "type": "Review",
+      "level": "Solid",
+      "finding": "Most of the literature consists of case reports.",
+      "review": "abstract",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/34147343/"
+    },
+    {
+      "title": "Psychological assessment of children reporting past-life memories",
+      "author": "Haraldsson",
+      "year": 2003,
+      "type": "Field study",
+      "level": "Solid",
+      "finding": "30 children and 30 controls. More daydreaming and dissociation, but no greater suggestibility.",
+      "review": "abstract",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/12689435/"
+    },
+    {
+      "title": "Memory, verbal ability and suggestibility in children reporting previous lives",
+      "author": "Haraldsson",
+      "year": 1995,
+      "type": "Field study",
+      "level": "Solid",
+      "finding": "23 children. Better memory and vocabulary than their peers, and no greater suggestibility.",
+      "review": "abstract",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/7623016/"
+    },
+    {
+      "title": "Adults who reported past lives as children · follow-up in the US",
+      "author": "Pehlivanova et al.",
+      "year": 2024,
+      "type": "Field study",
+      "level": "Exploratory",
+      "finding": "23 adults leading normal lives with high educational attainment.",
+      "review": "abstract",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/39649781/"
+    },
+    {
+      "title": "Do past-life memories persist into adulthood?",
+      "author": "Haraldsson & Abu-Izzedin",
+      "year": 2012,
+      "type": "Field study",
+      "level": "Exploratory",
+      "finding": "24 of 28 still reported memories, but only half of the statements matched what they had said as children.",
+      "review": "abstract",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/23124184/"
+    },
+    {
+      "title": "Three Sri Lankan cases with written records made before verification",
+      "author": "Stevenson & Samararatne",
+      "year": 1988,
+      "type": "Case report",
+      "level": "Cases and archives",
+      "finding": "Statements written down before anyone checked them, the strongest format for this kind of case.",
+      "review": "abstract",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/3199111/"
+    },
+    {
+      "title": "The James Leininger case · initial investigation",
+      "author": "Tucker",
+      "year": 2016,
+      "type": "Case report",
+      "level": "Cases and archives",
+      "review": "pending",
+      "url": "https://med.virginia.edu/perceptual-studies/wp-content/uploads/sites/360/2017/04/REI42-Tucker-James-LeiningerPIIS1550830716000331.pdf"
+    },
+    {
+      "title": "James Leininger · re-examination of the records",
+      "author": "Sudduth",
+      "year": 2022,
+      "type": "Reanalysis",
+      "level": "Cases and archives",
+      "finding": "Disputes the original investigation.",
+      "review": "abstract",
+      "url": "https://journalofscientificexploration.org/index.php/jse/article/download/2515/1561"
+    },
+    {
+      "title": "James Leininger · response to Sudduth",
+      "author": "Tucker",
+      "year": 2022,
+      "type": "Reanalysis",
+      "level": "Cases and archives",
+      "review": "pending",
+      "url": "https://journalofscientificexploration.org/index.php/jse/article/download/2613/1579"
+    }
+  ],
+  "Remote viewing": [
+    {
+      "title": "Evaluation of US government remote viewing research",
+      "author": "American Institutes for Research",
+      "year": 1995,
+      "type": "Review",
+      "level": "Solid",
+      "finding": "Commissioned by the US government. Both reviewers accepted results above chance in the laboratory, but only one considered the phenomenon proven. The report found it had never guided an intelligence operation.",
+      "review": "full",
+      "url": "https://irp.fas.org/program/collect/air1995.pdf"
+    },
+    {
+      "title": "Attempt to repeat the remote viewing experiments",
+      "author": "Marks & Kammann",
+      "year": 1978,
+      "type": "Experiment",
+      "level": "Solid",
+      "finding": "Repeated the original experiments and did not confirm them.",
+      "review": "abstract",
+      "url": "https://www.nature.com/articles/274680a0"
+    },
+    {
+      "title": "Follow-up of the CIA remote viewing experiments",
+      "author": "Escolà-Gascón et al.",
+      "year": 2023,
+      "type": "Experiment",
+      "level": "Solid",
+      "finding": "634 participants, with sealed targets and triple blinding, not preregistered. Believers guessing from images averaged 10.1 hits out of 32, with 8 expected by chance. Non-believers guessing from coordinates averaged 8.3, which the summary calls not significant although the paper’s own table marks it as significant.",
+      "review": "full",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37133806/"
+    },
+    {
+      "title": "Information transmission under sensory shielding",
+      "author": "Targ & Puthoff",
+      "year": 1974,
+      "type": "Experiment",
+      "level": "Exploratory",
+      "finding": "The original positive claim. Marks and Kammann did not confirm it.",
+      "review": "abstract",
+      "url": "https://www.nature.com/articles/251602a0"
+    },
+    {
+      "title": "STAR GATE · declassified documents",
+      "author": "CIA",
+      "year": null,
+      "type": "Archive",
+      "level": "Cases and archives",
+      "review": "pending",
+      "url": "https://www.cia.gov/readingroom/collection/stargate"
+    }
+  ],
+  "Morphic resonance": [
+    {
+      "title": "Chinese characters · preference and identification tasks with 154 participants",
+      "author": "Vernon, Hitchman & Roe",
+      "year": 2021,
+      "type": "Experiment",
+      "level": "Exploratory",
+      "finding": "Participants preferred the false characters. No support for the theory.",
+      "review": "abstract",
+      "url": "https://pure.northampton.ac.uk/en/publications/an-implicit-and-explicit-assessment-of-morphic-resonance-theory-u/"
+    },
+    {
+      "title": "Recognition of genuine and invented Chinese characters · 60 participants",
+      "author": "Robbins & Roe",
+      "year": 2010,
+      "type": "Experiment",
+      "level": "Exploratory",
+      "finding": "Real characters were recognized more often, but also falsely remembered more often.",
+      "review": "abstract",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/20633840/"
+    },
+    {
+      "title": "Wordle performance by time of day · three studies of learning",
+      "author": "Black, Butzer & Sheldrake",
+      "year": 2026,
+      "type": "Field study",
+      "level": "Exploratory",
+      "finding": "Two of the three studies did not find the predicted effect.",
+      "review": "abstract",
+      "url": "https://doi.org/10.31156/jaex.27438"
+    },
+    {
+      "title": "Conditioned aversion in chicks · test of formative causation",
+      "author": "Sheldrake",
+      "year": 1992,
+      "type": "Experiment",
+      "level": "Exploratory",
+      "finding": "Sheldrake reads the result as support.",
+      "review": "abstract",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/1341836/"
+    },
+    {
+      "title": "Conditioned aversion in chicks · alternative analysis of the same experiment",
+      "author": "Rose",
+      "year": 1992,
+      "type": "Reanalysis",
+      "level": "Exploratory",
+      "finding": "Rose reads the same data as a refutation.",
+      "review": "abstract",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/1341837/"
+    }
+  ],
+  "Memory in other organisms": [
+    {
+      "title": "Flatworms that remember after regrowing their heads",
+      "author": "Shomrat & Levin",
+      "year": 2013,
+      "type": "Experiment",
+      "level": "Solid",
+      "finding": "Trained worms showed traces of memory after decapitation and regeneration.",
+      "review": "abstract",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/23821717/"
+    },
+    {
+      "title": "Can a moth remember what it learned as a caterpillar?",
+      "author": "Blackiston et al.",
+      "year": 2008,
+      "type": "Experiment",
+      "level": "Solid",
+      "finding": "Learned aversion survived metamorphosis, probably through brain regions that persist.",
+      "review": "abstract",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/18320055/"
+    },
+    {
+      "title": "Associative learning in pea plants · blinded replication",
+      "author": "Markel",
+      "year": 2020,
+      "type": "Experiment",
+      "level": "Solid",
+      "finding": "Larger sample than the original. No evidence of learning.",
+      "review": "abstract",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/32573434/"
+    },
+    {
+      "title": "Associative learning in pea plants",
+      "author": "Gagliano et al.",
+      "year": 2016,
+      "type": "Experiment",
+      "level": "Exploratory",
+      "finding": "The original positive claim. A blinded replication did not confirm it.",
+      "review": "abstract",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/27910933/"
+    },
+    {
+      "title": "Habituation in the sensitive plant Mimosa",
+      "author": "Gagliano et al.",
+      "year": 2014,
+      "type": "Experiment",
+      "level": "Exploratory",
+      "finding": "Plants stopped reacting to harmless drops and kept the change for a month.",
+      "review": "abstract",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/24390479/"
+    }
+  ],
+  "Overviews and archives": [
+    {
+      "title": "The experimental evidence for psi · review",
+      "author": "Cardeña",
+      "year": 2018,
+      "type": "Review",
+      "level": "Solid",
+      "finding": "The case in favour, in a leading psychology journal.",
+      "review": "abstract",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/29792448/"
+    },
+    {
+      "title": "Parapsychology’s elusive quest · reply to Cardeña",
+      "author": "Reber & Alcock",
+      "year": 2020,
+      "type": "Review",
+      "level": "Solid",
+      "finding": "The case against. Argues from scientific principle rather than from the data.",
+      "review": "abstract",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/31192620/"
+    },
     {
       "title": "Near-death experience research and publications",
       "author": "University of Virginia",
       "year": null,
       "type": "Archive",
+      "level": "Cases and archives",
+      "review": "pending",
       "url": "https://med.virginia.edu/clinical/psychiatry-neurobehavioral-sciences/perceptual-studies/our-research/near-death-experiences-ndes"
     },
     {
@@ -873,6 +1970,8 @@
       "author": "University of Virginia",
       "year": null,
       "type": "Archive",
+      "level": "Cases and archives",
+      "review": "pending",
       "url": "https://med.virginia.edu/clinical/psychiatry-neurobehavioral-sciences/perceptual-studies/our-research/children-who-report-memories-of-previous-lives"
     },
     {
@@ -880,6 +1979,8 @@
       "author": "NDERF",
       "year": null,
       "type": "Archive",
+      "level": "Cases and archives",
+      "review": "pending",
       "url": "https://www.nderf.org/"
     },
     {
@@ -887,6 +1988,8 @@
       "author": "IANDS",
       "year": null,
       "type": "Archive",
+      "level": "Cases and archives",
+      "review": "pending",
       "url": "https://iands.org/"
     },
     {
@@ -894,6 +1997,8 @@
       "author": "Windbridge Research Center",
       "year": null,
       "type": "Archive",
+      "level": "Cases and archives",
+      "review": "pending",
       "url": "https://www.windbridge.org/"
     },
     {
@@ -901,6 +2006,8 @@
       "author": "Dean Radin",
       "year": null,
       "type": "Archive",
+      "level": "Cases and archives",
+      "review": "pending",
       "url": "https://www.deanradin.com/recommended-references"
     },
     {
@@ -908,6 +2015,8 @@
       "author": "Rupert Sheldrake",
       "year": null,
       "type": "Archive",
+      "level": "Cases and archives",
+      "review": "pending",
       "url": "https://www.sheldrake.org/research"
     },
     {
@@ -915,6 +2024,8 @@
       "author": "Journal of Scientific Exploration",
       "year": null,
       "type": "Archive",
+      "level": "Cases and archives",
+      "review": "pending",
       "url": "https://journalofscientificexploration.org/index.php/jse/issue/archive"
     }
   ]
